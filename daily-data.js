@@ -1,5 +1,5 @@
 window.dailyScan = {
-  "checkedAt": "2026-11-23T03:22:09.208Z",
+  "checkedAt": "2026-11-24T04:28:55.015Z",
   "sources": {
     "mynavi": "partial",
     "rikunabi": "partial",
@@ -2277,7 +2277,7 @@ window.dailyScan = {
       "url": "https://careers.classmethod.jp/requirements/new-graduate2028-engineer/",
       "employeeCount": 621,
       "companySizeUrl": "https://classmethod.jp/company/finance/",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-24",
       "audience": "2028년 3월 대학·단기대학·전문학교 등 졸업 예정자. 전공 무관이며 프로그래밍 학습·언어 사용 경험과 Git 등 버전 관리 도구의 기본 경험이 필요합니다.",
       "summary": "AWS 등 클라우드 환경의 인프라를 설계·구축·운영하고 웹 앱 개발과 고객 요구사항 정의에도 참여합니다. 공개 채용 페이지에 신청 마감일은 표시되지 않습니다."
     },
@@ -2296,7 +2296,7 @@ window.dailyScan = {
       "url": "https://www.serverworks.co.jp/recruit/guideline-newgraduate/",
       "employeeCount": 367,
       "companySizeUrl": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y5TF.pdf",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-24",
       "audience": "2028년 4월 정규직 입사가 가능하고 단기대학 졸업에 상응하는 학력 이상인 사람. 고등전문학교 본과와 2년제 전문학교를 포함하며 전공 무관입니다.",
       "summary": "AWS 설계·구축·운영 직무를 포함한 신입 채용 온라인 설명회입니다. 공개 페이지에서 11~12월 개최일을 안내하며 신청 마감일은 표시하지 않습니다. 설명회 후 선고에 진입할 수 있습니다."
     },
@@ -3068,7 +3068,7 @@ window.dailyScan = {
         "online"
       ],
       "location": "도쿄·나고야·오사카·히로시마·마쓰야마·후쿠오카 또는 일본 국내 자택(팀별 협의)",
-      "verifiedOn": "2026-11-23",
+      "verifiedOn": "2026-11-24",
       "audience": "2028년 4월 입사가 가능하고 입사 시 취업 경력이 1년 미만인 지원자. UNIX 명령어 기초·프로그래밍 경험·Git/GitHub 사용 경험이 필요합니다.",
       "summary": "cybozu.com 클라우드 기반의 SRE, 데이터스토어, 네트워크·데이터센터 분야를 담당합니다. 연중 접수하며 공개된 신청 마감일은 없습니다.",
       "employeeCountAsOf": "2025-12"
@@ -3307,13 +3307,13 @@ window.dailyScan = {
       "date": "",
       "time": "",
       "url": "https://recruit.jbs.co.jp/newgraduate/event/senko/",
-      "employeeCount": 2839,
-      "companySizeUrl": "https://recruit.jbs.co.jp/data/",
+      "employeeCount": 2759,
+      "companySizeUrl": "https://info.gbiz.go.jp/hojin/edinetDownload?docId=S100XB8X",
       "regions": [
         "online"
       ],
       "location": "온라인(라이브 / 녹화)",
-      "verifiedOn": "2026-11-20",
+      "verifiedOn": "2026-11-24",
       "audience": "2025년 3월~2028년 3월 대학·대학원·고전·전문학교 졸업(예정)자 또는 취업 경력 3년 미만인 지원자. 전공 불문이며 외국인은 업무상 일본어 의사소통이 필요합니다.",
       "summary": "2026년 10월 29일부터 신청을 받는 선고 연계 회사설명회입니다. 라이브 또는 녹화 방식으로 회사와 IT 엔지니어 직무를 알아보고 이후 전형 안내를 받습니다. 개별 일정은 마이페이지에서 확인합니다.",
       "employeeCountAsOf": "2025-09"
@@ -3488,7 +3488,7 @@ window.dailyScan = {
         "nationwide"
       ],
       "location": "수도권 및 일본 내 사업장",
-      "verifiedOn": "2026-11-20",
+      "verifiedOn": "2026-11-24",
       "audience": "2028년 3월 대학·대학원·고전 졸업·수료 예정자, 전공 불문. 종합직 중 시스템 엔지니어 지원 대상입니다.",
       "summary": "공식 28졸 SE 모집요강에서 엔트리→회사설명회→적성검사·면접 절차를 안내합니다. 선고 예약 일정과 신청 마감일은 공개되지 않았으며 마이나비 또는 공식 지원 경로에서 개별 안내를 확인해야 합니다.",
       "employeeCountAsOf": "2026-01"
@@ -4041,6 +4041,123 @@ window.dailyScan = {
       "cloudReason": "채용 법인 DTS의 AWS·Azure 구축·전환·운영 사업을 확인했습니다. 이 공고는 일반 SE 직무 체험·연구 프로그램이며 클라우드 기술 실습을 명시하지 않습니다.",
       "cloudEvidenceUrl": "https://www.dts.co.jp/solution_pkg/region/cloud/",
       "cloudVerifiedOn": "2026-11-23"
+    },
+    {
+      "id": "mynavi-1889-Oelc2",
+      "company": "CEC",
+      "title": "28졸 IT 컨설팅·SE 요구사항 정의 및 제안 1일 체험",
+      "type": "internship",
+      "source": "mynavi",
+      "date": "2026-12-31",
+      "time": "",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=1889&optNo=Oelc2",
+      "employeeCount": 1659,
+      "companySizeUrl": "https://www.cec-ltd.co.jp/ir/2026/03/guide_20260312.pdf",
+      "regions": [
+        "kanto",
+        "chubu",
+        "online"
+      ],
+      "location": "도쿄·아이치 사업장 또는 온라인(Zoom)",
+      "verifiedOn": "2026-11-24",
+      "audience": "2028졸을 적극 접수하며 대학·대학원·고등전문학교 재학생 대상, 전공 무관입니다. 인터넷 연결 PC·카메라·마이크와 Excel·Word 사용 환경이 필요합니다. 선고 없이 선착순입니다.",
+      "summary": "실제 고객 사례를 바탕으로 팀을 구성해 요구사항을 듣고 IT 해결안을 제안·발표하며 피드백을 받습니다. 전문 지식 없이 참가할 수 있는 일반 SE 직무 체험으로, 2026년 6월~2027년 2월에 월 약 4회 개최합니다.",
+      "cloudRelated": true,
+      "cloudReason": "채용 법인의 클라우드 서비스·클라우드 전환 사업을 확인했습니다. 이 행사는 일반 SE 개발·제안 체험이며 클라우드 전용 실습을 명시하지 않습니다.",
+      "cloudEvidenceUrl": "https://www.cec-ltd.co.jp/ir/aboutus/guide_pdf/vision2030-management_plan2025-27.pdf",
+      "cloudVerifiedOn": "2026-11-24"
+    },
+    {
+      "id": "mynavi-1889-ktp-V",
+      "company": "CEC",
+      "title": "28졸 Scratch 레이싱 게임 개발·SE 업무 온라인 체험",
+      "type": "internship",
+      "source": "mynavi",
+      "date": "2026-11-30",
+      "time": "",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=1889&optNo=ktp-V",
+      "employeeCount": 1659,
+      "companySizeUrl": "https://www.cec-ltd.co.jp/ir/2026/03/guide_20260312.pdf",
+      "regions": [
+        "online"
+      ],
+      "location": "온라인(Zoom)",
+      "verifiedOn": "2026-11-24",
+      "audience": "2028졸을 적극 접수하며 문·이과 모두 참가할 수 있습니다. 프로그래밍 미경험자도 가능하며 인터넷 연결 PC·카메라·마이크와 Chrome이 필요합니다. 스마트폰·태블릿은 사용할 수 없습니다. 선착순입니다.",
+      "summary": "IT 업계·SE 업무를 소개하고 Scratch 블록을 조합해 팀으로 레이싱 게임을 만드는 약 3시간의 개발 체험입니다. 2026년 6월~2027년 2월에 매월 개최하며 구체 일정은 예약 화면에서 확인합니다. 클라우드 전용 실습은 아닙니다.",
+      "cloudRelated": true,
+      "cloudReason": "채용 법인의 클라우드 서비스·클라우드 전환 사업을 확인했습니다. 이 행사는 일반 SE 개발·제안 체험이며 클라우드 전용 실습을 명시하지 않습니다.",
+      "cloudEvidenceUrl": "https://www.cec-ltd.co.jp/ir/aboutus/guide_pdf/vision2030-management_plan2025-27.pdf",
+      "cloudVerifiedOn": "2026-11-24"
+    },
+    {
+      "id": "mynavi-70316-ifcH7",
+      "company": "일본비즈니스시스템즈(JBS)",
+      "title": "28졸 Microsoft Copilot 도입 지원·엔지니어 업무 게임 체험",
+      "type": "internship",
+      "source": "mynavi",
+      "date": "2026-11-26",
+      "time": "",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=70316&optNo=ifcH7",
+      "employeeCount": 2759,
+      "companySizeUrl": "https://info.gbiz.go.jp/hojin/edinetDownload?docId=S100XB8X",
+      "regions": [
+        "online"
+      ],
+      "location": "온라인(Zoom·카메라와 마이크 사용)",
+      "verifiedOn": "2026-11-24",
+      "audience": "2028졸을 포함해 4년제 대학·대학원·고등전문학교·전문학교 학생 대상이며 전공·학년을 묻지 않습니다. 선고 없이 선착순으로 참가합니다.",
+      "summary": "Microsoft Copilot의 고객 도입·활용을 지원하는 입사 3년차 JBS 엔지니어 역할을 온라인 팀 게임으로 체험합니다. 설명·게임·피드백을 포함한 3시간 과정으로, 2026년 5월~2027년 2월 매월 2회 이상 안내합니다. 모집 법인은 일본비즈니스시스템즈입니다.",
+      "cloudRelated": true,
+      "cloudReason": "Microsoft 클라우드 사업 기업 JBS의 Copilot 도입·활용 지원 업무 체험입니다. 원문에 없는 인프라 구축 실습은 추정하지 않습니다.",
+      "cloudEvidenceUrl": "https://www.jbs.co.jp/corp/ir/finance/segement",
+      "cloudVerifiedOn": "2026-11-24"
+    },
+    {
+      "id": "mynavi-70316-6S98B",
+      "company": "일본비즈니스시스템즈(JBS)",
+      "title": "28졸 IT·SIer 업계 이해 60분 온라인 세미나",
+      "type": "briefing",
+      "source": "mynavi",
+      "date": "2026-11-27",
+      "time": "",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=70316&optNo=6S98B",
+      "employeeCount": 2759,
+      "companySizeUrl": "https://info.gbiz.go.jp/hojin/edinetDownload?docId=S100XB8X",
+      "regions": [
+        "online"
+      ],
+      "location": "온라인",
+      "verifiedOn": "2026-11-24",
+      "audience": "2028졸을 포함해 4년제 대학·대학원·고등전문학교·전문학교 학생 대상입니다. 전공·학년 무관이며 IT 사전 지식은 필요 없습니다. 선착순입니다.",
+      "summary": "일상 속 IT 사례와 투표·채팅 활동을 통해 IT 업계 지도, SIer의 역할과 JBS의 위치·문제 해결 사례를 소개합니다. 2026년 4월~2027년 2월 매월 개최하는 60분 일반 업계·직무 연구 세미나입니다.",
+      "cloudRelated": true,
+      "cloudReason": "Microsoft 클라우드 사업 기업 JBS의 일반 IT 업계·직원 교류 행사입니다. 클라우드 전용 기술 행사로 명시되지 않았습니다.",
+      "cloudEvidenceUrl": "https://www.jbs.co.jp/corp/ir/finance/segement",
+      "cloudVerifiedOn": "2026-11-24"
+    },
+    {
+      "id": "mynavi-70316-r0tY3",
+      "company": "일본비즈니스시스템즈(JBS)",
+      "title": "28졸 JBS 온라인 사내 투어·현장 직원 좌담회",
+      "type": "briefing",
+      "source": "mynavi",
+      "date": "2026-11-27",
+      "time": "",
+      "url": "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=70316&optNo=r0tY3",
+      "employeeCount": 2759,
+      "companySizeUrl": "https://info.gbiz.go.jp/hojin/edinetDownload?docId=S100XB8X",
+      "regions": [
+        "online"
+      ],
+      "location": "온라인(Zoom 웨비나·카메라와 마이크 끄기 가능)",
+      "verifiedOn": "2026-11-24",
+      "audience": "2028졸을 포함해 4년제 대학·대학원·고등전문학교·전문학교 학생 대상, 전공·학년 무관입니다. 선고 없이 선착순으로 참가합니다.",
+      "summary": "사진·영상으로 도라노몬힐스 사무실을 둘러보고 현장 엔지니어·영업 담당 직원 2명의 대담과 실시간 질문 응답을 듣습니다. 회사 문화·근무 환경을 살피는 60분 온라인 행사로, 2026년 4월~2027년 2월 매월 여러 차례 안내합니다.",
+      "cloudRelated": true,
+      "cloudReason": "Microsoft 클라우드 사업 기업 JBS의 일반 IT 업계·직원 교류 행사입니다. 클라우드 전용 기술 행사로 명시되지 않았습니다.",
+      "cloudEvidenceUrl": "https://www.jbs.co.jp/corp/ir/finance/segement",
+      "cloudVerifiedOn": "2026-11-24"
     }
   ],
   "companies": {
@@ -4140,16 +4257,23 @@ window.dailyScan = {
       "url": "https://www.nttdata-with.com/company/outline.html",
       "sizeApproximate": true,
       "foreignHiring": {
-        "status": "unknown",
-        "scope": "unknown",
-        "reason": "해당 기업의 공식 도메인과 공개 채용 자료를 검색했지만, 채용 법인 단독의 외국인 채용 인원·입사 또는 재직 사례를 확인하지 못했습니다. 공개 근거 미확보이며 이력 없음이나 지원 불가로 단정하지 않습니다.",
-        "checkedOn": "2026-11-21",
+        "status": "policy_only",
+        "scope": "current_policy",
+        "reason": "공식 DE&I 방침에서 국적·인종 등을 포함한 다양성을 수용하고 차별을 금지한다고 명시합니다. 2026-11-24 공식 채용·DE&I 자료 및 공개 검색으로 법인 단독의 외국인 입사·재직 사례나 신입 인원은 확인하지 못했습니다. 그룹 고객의 외국인 직원 지원 업무를 이 법인의 채용 실적으로 간주하지 않았습니다.",
+        "checkedOn": "2026-11-24",
         "reviewUrls": [
           "https://www.nttdata-with.com/recruit/index.html",
           "https://www.nttdata-with.com/recruit/info/career/faq.html",
-          "https://www.nttdata-with.com/privacy/recruit.html"
+          "https://www.nttdata-with.com/privacy/recruit.html",
+          "https://www.nttdata-with.com/recruit/",
+          "https://www.nttdata-with.com/dei/"
         ],
-        "evidence": [],
+        "evidence": [
+          {
+            "url": "https://www.nttdata-with.com/dei/",
+            "label": "공식 DE&I·국적 차별 금지 방침"
+          }
+        ],
         "searchScope": "공식 도메인·기업명과 외국인/외국 국적 채용·직원 키워드의 공개 검색"
       }
     },
@@ -5405,7 +5529,7 @@ window.dailyScan = {
     "일본비즈니스시스템즈(JBS)": {
       "industry": "it",
       "address": "東京都港区虎ノ門2-6-1 虎ノ門ヒルズ ステーションタワー20F",
-      "business": "기업 IT 환경의 도입·구축·운영과 애플리케이션·업무 시스템 서비스를 제공합니다.",
+      "business": "Microsoft 클라우드를 중심으로 기업 IT 환경의 도입·구축·운영과 애플리케이션 서비스를 제공합니다. 사원 수는 2025년 9월 말 제출 법인 단독 2,759명이며 기존 그룹 합산 2,839명과 구분했습니다.",
       "url": "https://www.jbs.co.jp/corp/aboutus",
       "revenueMillionYen": 215198,
       "revenueBasis": "standalone",
@@ -5415,7 +5539,7 @@ window.dailyScan = {
       "cloudRelated": true,
       "cloudReason": "Microsoft 클라우드를 중심으로 클라우드 도입·구축·운영·보안 사업을 제공합니다.",
       "cloudEvidenceUrl": "https://www.jbs.co.jp/corp/ir/finance/segement",
-      "cloudVerifiedOn": "2026-11-20",
+      "cloudVerifiedOn": "2026-11-24",
       "foreignHiring": {
         "status": "confirmed",
         "scope": "hiring_entity",
@@ -5433,7 +5557,11 @@ window.dailyScan = {
           }
         ],
         "searchScope": "공식 도메인·기업명과 외국인/외국 국적 채용·직원 키워드의 공개 검색"
-      }
+      },
+      "employeeCount": 2759,
+      "companySizeUrl": "https://info.gbiz.go.jp/hojin/edinetDownload?docId=S100XB8X",
+      "employeeAsOf": "2025-09-30",
+      "employeeVerifiedOn": "2026-11-24"
     },
     "Works Human Intelligence": {
       "industry": "it",
@@ -5592,24 +5720,34 @@ window.dailyScan = {
       "revenueBasis": "standalone",
       "revenueFiscalYear": "2026년 1월기",
       "revenueUrl": "https://www.cec-ltd.co.jp/ir/2026/03/accounting_20260312.pdf",
-      "revenueVerifiedOn": "2026-11-20",
+      "revenueVerifiedOn": "2026-11-24",
       "cloudRelated": true,
       "cloudReason": "기업 공식 중기계획에서 클라우드 서비스 사업 및 시스템 기반의 클라우드 전환을 확인했습니다.",
       "cloudEvidenceUrl": "https://www.cec-ltd.co.jp/ir/aboutus/guide_pdf/vision2030-management_plan2025-27.pdf",
-      "cloudVerifiedOn": "2026-11-20",
+      "cloudVerifiedOn": "2026-11-24",
       "foreignHiring": {
-        "status": "unknown",
-        "scope": "unknown",
-        "reason": "해당 기업의 공식 도메인과 공개 채용 자료를 검색했지만, 채용 법인 단독의 외국인 채용 인원·입사 또는 재직 사례를 확인하지 못했습니다. 공개 근거 미확보이며 이력 없음이나 지원 불가로 단정하지 않습니다.",
-        "checkedOn": "2026-11-21",
+        "status": "policy_only",
+        "scope": "current_policy",
+        "reason": "2026년4월 공식 지배구조 보고서에서 외국 국적·경력자의 관리자 등용에 제도적·조직적 편견이 없다고 안내합니다. 이는 등용 방침이며, 법인 단독의 실제 외국인 입사·재직 인원이나 28졸 실적은 확인하지 못했습니다. 보고서 본문 직접 조회는 시간 초과여서 공개 검색에 제공된 공식 보고서 내용을 근거로 범위를 제한했습니다.",
+        "checkedOn": "2026-11-24",
         "reviewUrls": [
           "https://recruit.cec-ltd.co.jp/recruit/requirements.html",
           "https://recruit.cec-ltd.co.jp/recruit/faq.html",
-          "https://www.cec-ltd.co.jp/inquiry/carrer/"
+          "https://www.cec-ltd.co.jp/inquiry/carrer/",
+          "https://www.cec-ltd.co.jp/en/ir/2026/04/corporate_governance.pdf"
         ],
-        "evidence": [],
+        "evidence": [
+          {
+            "url": "https://www.cec-ltd.co.jp/en/ir/2026/04/corporate_governance.pdf",
+            "label": "공식2026년4월 지배구조·외국 국적 관리자 등용 방침"
+          }
+        ],
         "searchScope": "공식 도메인·기업명과 외국인/외국 국적 채용·직원 키워드의 공개 검색"
-      }
+      },
+      "employeeCount": 1659,
+      "companySizeUrl": "https://www.cec-ltd.co.jp/ir/2026/03/guide_20260312.pdf",
+      "employeeAsOf": "2026-01-31",
+      "employeeVerifiedOn": "2026-11-24"
     },
     "포커스시스템즈": {
       "industry": "it",
@@ -5983,7 +6121,7 @@ window.dailyScan = {
         "label": "28졸 IT 계열 인턴십·직무 체험",
         "startUrl": "https://job.mynavi.jp/28/pc/corpinfo/displayCorpSearchByIs/doSearchOther?isCourseOccupationCd=9",
         "status": "partial",
-        "checkedOn": "2026-11-23",
+        "checkedOn": "2026-11-24",
         "pages": [
           {
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displayCorpSearchByIs/doSearchOther?isCourseOccupationCd=9",
@@ -6124,6 +6262,10 @@ window.dailyScan = {
           {
             "url": "https://job.mynavi.jp/28/pc/corpinfo/searchCorpListByIs/doSpecifiedPage",
             "label": "IT 계열 체험 35페이지 (공개 번호 이동)"
+          },
+          {
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/searchCorpListByIs/doSpecifiedPage",
+            "label": "IT 계열 체험 36페이지 (공개 번호 이동)"
           }
         ],
         "pending": [
@@ -6162,7 +6304,6 @@ window.dailyScan = {
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=8Thi3&corpId=103761",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=-jJlv&corpId=103761",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=mBni2&corpId=50590",
-          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=ifcH7&corpId=70316",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=6l9F7&corpId=106659",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=-lip3&corpId=88089",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=V7-kD&corpId=103671",
@@ -6382,7 +6523,6 @@ window.dailyScan = {
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=87014&optNo=r8HtX",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=87014&optNo=z6WIH",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=112684&optNo=Z-hBn",
-          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=1889&optNo=Oelc2",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=88554&optNo=fxfIl",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=259892&optNo=v7xTf",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=259892&optNo=fwPYI",
@@ -7483,10 +7623,128 @@ window.dailyScan = {
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Zo6-O&corpId=72876",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=vUQ-1&corpId=104890",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=0nsy1&corpId=58520",
-          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=aGT7q&corpId=109155"
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=aGT7q&corpId=109155",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=vvgcy&corpId=3723",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=EJnuD&corpId=3723",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=MCaWO&corpId=64809",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=bjGe4&corpId=611",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Vm-14&corpId=635",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Vn2v3&corpId=2624",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=p8vsd&corpId=3283",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=993W3&corpId=3388",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=8Q8UB&corpId=3397",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=5WzsX&corpId=4685",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=clQYq&corpId=4685",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=NQXpf&corpId=5554",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=6M6Yo&corpId=21066",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=0EBN-&corpId=18397",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Fo5Nt&corpId=82548",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=kJOE4&corpId=82548",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=B3S-f&corpId=110116",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=p6uoo&corpId=290359",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=u3MUp&corpId=222528",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=ls5Dh&corpId=91150",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=6YMn6&corpId=271663",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=eslyU&corpId=204026",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=V1-m4&corpId=88815",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=-1Eit&corpId=243714",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=I1dnd&corpId=92668",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=lqIYt&corpId=63274",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=0-5bH&corpId=88515",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=c13wW&corpId=73699",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Vw8aY&corpId=62164",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=d2-Pa&corpId=88563",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=QcJx6&corpId=92537",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=cJOu4&corpId=68835",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=sFUXY&corpId=57778",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=FXX24&corpId=57778",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=q-Dx4&corpId=222742",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Lb0I1&corpId=98096",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=DP4UV&corpId=88685",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=hMsbI&corpId=220712",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=uqdkQ&corpId=64229",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=a7iGp&corpId=64229",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=CZ-vX&corpId=261425",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Y3Jn2&corpId=261425",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Bpbe-&corpId=261425",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=L73gd&corpId=40315",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=4WBTh&corpId=108098",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=dyoKm&corpId=108098",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=uLlPU&corpId=221286",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=XIkUX&corpId=69656",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=WiWCY&corpId=69656",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=bK2io&corpId=84945",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=lbV4v&corpId=84945",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=CITzY&corpId=84945",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=97iz3&corpId=66889",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=c-r8O&corpId=66889",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=jAtPt&corpId=66889",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Bfs0h&corpId=105079",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Xh7YW&corpId=79007",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=m21Ct&corpId=72250",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=H3ujs&corpId=77431",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=gvkAz&corpId=201173",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=8kiY-&corpId=215450",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=DVf6z&corpId=275966",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=KxG5v&corpId=206869",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=j8KhW&corpId=254844",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=VCir6&corpId=241806",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=SE6do&corpId=77423",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=m7YcH&corpId=77423",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=PLBss&corpId=283702",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=6H5zB&corpId=283702",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=-yPI-&corpId=224698",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=9Ispo&corpId=231150",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=B3owf&corpId=231150",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=wHmGI&corpId=285946",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=sdNHY&corpId=59636",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=QH9Nf&corpId=87700",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=wxy8O&corpId=80902",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=XW8X6&corpId=232182",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=eQGzB&corpId=232182",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=-1BzU&corpId=232182",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=n6EYY&corpId=107841",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=9F1q1&corpId=107841",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=AfNg3&corpId=76451",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=zGHaQ&corpId=76451",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=zDDkt&corpId=76451",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=VzQjD&corpId=86451",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=-5pjO&corpId=86451",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=BZgNh&corpId=270026",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=5IJef&corpId=113020",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=oCYd3&corpId=53539",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=imqd2&corpId=79208",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=pmEvp&corpId=79208",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Boqbd&corpId=258763",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=1OOXs&corpId=258763",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=klhld&corpId=233781",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=6ugP-&corpId=87413",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=ooA34&corpId=57309",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=D98Ms&corpId=102145",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=kBQuI&corpId=102145",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=g6DA1&corpId=84881",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=fno1I&corpId=68498",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=qQbPV&corpId=206985",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Wa5iW&corpId=110351",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=r81u6&corpId=70601",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Z-qpm&corpId=70601",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=8MAdh&corpId=292097",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=UiDI0&corpId=292097",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=20rNX&corpId=107116",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=9hyIo&corpId=55874",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=u6Y6t&corpId=84798",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=JTGTV&corpId=100625",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Y5aNW&corpId=100625",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=w5QCH&corpId=100625",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=m1UyW&corpId=106886",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=4c293&corpId=81816",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=5UsHH&corpId=81816",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=DKwZp&corpId=55373",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=XEeyt&corpId=39127",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=a8nX7&corpId=82037"
         ],
         "nextUrl": "https://job.mynavi.jp/28/pc/corpinfo/displayCorpSearchByIs/doSearchOther?isCourseOccupationCd=9",
-        "note": "11월 19일 첫 페이지를 재확인하고 공개 번호를 따라 31~34페이지의 서로 다른 모집 결과를 열었습니다. 각 페이지 후보 링크를 pending에 보존했습니다. 다음은 35페이지입니다. 31페이지 료모 시스템즈와 컴퓨터 매니지먼트 상세를 확인했으나 법인 단독 사원 수 확인이 남아 대기합니다. ALSOK OcoT2·GqRA3는 그룹 모집의 실제 IT 직무와 법인별 사원 수 확인이 남았습니다.\n2026-11-20 예약 갱신: 규모 제한 없는 IT 체험 첫 페이지의 공개 검색 본문을 재확인(1,388사·47페이지 표시). 사쿠라 정보시스템의 체험·설명회 2건을 상세 확인·추가. 번호와 다음 30사 표시는 있으나 검색 도구에서 실행 가능한 페이지 링크로 제공되지 않아 35페이지 이동은 확인하지 못함. 새 열람 페이지를 추가하지 않았고 다음은 공개 브라우저에서 35페이지. 첫 페이지 다른 후보는 기존 pending에서 계속 검토하며 이번에 전부 심사하지 않음.\n2026-11-23: 규모 제한 없는 공개 IT 체험 목록 첫 페이지와 화면에 표시된 번호를 따라 10·14·18·22·26·30·34·35페이지의 모집 결과를 확인했습니다(1,371사·46페이지). 저장된 1~34페이지 이력은 중복 가산하지 않고 35페이지만 추가했습니다. 열람한 페이지의 미심사 후보는 pending에 보존했습니다. 다음은 동일 공개 목록의 36페이지이며 아직 전체 후보 심사 전입니다."
+        "note": "11월 19일 첫 페이지를 재확인하고 공개 번호를 따라 31~34페이지의 서로 다른 모집 결과를 열었습니다. 각 페이지 후보 링크를 pending에 보존했습니다. 다음은 35페이지입니다. 31페이지 료모 시스템즈와 컴퓨터 매니지먼트 상세를 확인했으나 법인 단독 사원 수 확인이 남아 대기합니다. ALSOK OcoT2·GqRA3는 그룹 모집의 실제 IT 직무와 법인별 사원 수 확인이 남았습니다.\n2026-11-20 예약 갱신: 규모 제한 없는 IT 체험 첫 페이지의 공개 검색 본문을 재확인(1,388사·47페이지 표시). 사쿠라 정보시스템의 체험·설명회 2건을 상세 확인·추가. 번호와 다음 30사 표시는 있으나 검색 도구에서 실행 가능한 페이지 링크로 제공되지 않아 35페이지 이동은 확인하지 못함. 새 열람 페이지를 추가하지 않았고 다음은 공개 브라우저에서 35페이지. 첫 페이지 다른 후보는 기존 pending에서 계속 검토하며 이번에 전부 심사하지 않음.\n2026-11-23: 규모 제한 없는 공개 IT 체험 목록 첫 페이지와 화면에 표시된 번호를 따라 10·14·18·22·26·30·34·35페이지의 모집 결과를 확인했습니다(1,371사·46페이지). 저장된 1~34페이지 이력은 중복 가산하지 않고 35페이지만 추가했습니다. 열람한 페이지의 미심사 후보는 pending에 보존했습니다. 다음은 동일 공개 목록의 36페이지이며 아직 전체 후보 심사 전입니다.\n2026-11-24: 규모 제한 없는 IT 체험 목록(1,370사·46페이지)의 첫 페이지와 공개 번호 10·14·18·22·26·30·34를 거쳐 저장된 다음 위치 36페이지의 서로 다른 모집 결과를 확인했습니다. 36페이지만 새 이력으로 추가하고 각 열람 페이지의 미확인 후보를 보존했습니다. 다음은 공개 목록의 37페이지이며 상세 대기가 남아 partial입니다."
       },
       {
         "id": "it-research",
@@ -7556,7 +7814,6 @@ window.dailyScan = {
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=V4gb1&corpId=103761",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=RPA0W&corpId=39437",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=vXCDh&corpId=39437",
-          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=6S98B&corpId=70316",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=G5WVp&corpId=222557",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=2yl8q&corpId=88089",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=v49nn&corpId=88089",
@@ -7730,7 +7987,6 @@ window.dailyScan = {
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=rj0E1&corpId=89316",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=RPA0W&corpId=39437",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=vXCDh&corpId=39437",
-          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=6S98B&corpId=70316",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=vwSyW&corpId=106659",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=G5WVp&corpId=222557",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=2yl8q&corpId=88089",
@@ -7803,6 +8059,24 @@ window.dailyScan = {
         "pending": [],
         "nextUrl": "",
         "note": "공개 코스 목록과 개별 원문에서 직무 체험 1건·세미나 3건을 확인·등록했습니다. 목록 검색 본문은 10/22 갱신 상태로 11/15 종료 코스가 남아 있어 전체 최신 코스 확인 완료로 간주하지 않습니다. 이공계 IT 커리어 세미나의 새 회차 여부는 공개 세미나 목록에서 재확인이 필요합니다."
+      },
+      {
+        "id": "cec-jbs-courses-20261124",
+        "label": "CEC·JBS 28졸 기업별 직무 체험·설명회 확인",
+        "startUrl": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminarList/index?corpId=1889",
+        "status": "partial",
+        "checkedOn": "2026-11-24",
+        "pages": [
+          {
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/displaySeminarList/index?corpId=1889",
+            "label": "CEC 공개 세미나 목록"
+          }
+        ],
+        "pending": [
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?corpId=1889&optNo=3fhM4"
+        ],
+        "nextUrl": "",
+        "note": "CEC 제안·개발 체험 2건, JBS Copilot 업무 체험·업계 이해·직원 좌담회 3건을 개별 원문에서 확인해 추가했습니다. CEC 리더 과정 3fhM4는 개최 기간이 2027년 2월까지인데 상세 마감은 2027-11-24, 다른 코스 안내는 2027-11-30으로 서로 달라 대기합니다. 탐구 과정의 공개 예약 회차는 오늘 11/24 10:00~12:30으로 이미 끝나 추가하지 않았습니다. 다른 회차는 공개 예약 목록에서 재확인합니다. JBS 그룹 모집 표제와 구분해 실제 JBS 행사·채용 법인 단독 인원을 확인했습니다."
       }
     ],
     "rikunabi": [
@@ -7811,7 +8085,7 @@ window.dailyScan = {
         "label": "소프트웨어 개발 업종 모집",
         "startUrl": "https://job.rikunabi.com/job_search/indu2-2204/",
         "status": "partial",
-        "checkedOn": "2026-11-23",
+        "checkedOn": "2026-11-24",
         "pages": [
           {
             "url": "https://job.rikunabi.com/job_search/indu2-2204/",
@@ -8240,7 +8514,7 @@ window.dailyScan = {
           "https://job.rikunabi.com/job_descriptions/d43634d7d05270e8/"
         ],
         "nextUrl": "",
-        "note": "11월 19일 공개 브라우저에서 소프트웨어 목록이 HTTP 503 점검 화면으로 표시됐습니다. 검색 도구에는 2주 전 목록이 남아 있으나 오늘 열람한 모집 페이지로 추가하지 않았습니다. 대기 후보 6b2593aa08a109fb도 원문 확인 실패로 보존합니다. 점검 종료 후 첫 페이지와 기존 5페이지 이후를 재시도합니다.\n2026-11-20 예약 갱신: 공개 검색 본문의 첫 페이지 모집 결과와 일본 알고리즘 기업 모집을 확인했으나 다음 페이지 링크가 본문에 없음. 6b2593aa08a109fb·34a5c258bf409715·d43634d7d05270e8 상세는 Cache miss, 82f11555ad75032b는 503. 원래 이어갈 6페이지 및 실제 크롬에서 정상인 별도 목록 16페이지는 보존. 추가 열람 페이지 없음.\n2026-11-23 공개 브라우저에서 HTTP503·메ンテナンス 화면으로 모집 목록이 표시되지 않았습니다. 검색 도구의 이전 수집 목록은 오늘 새 열람 페이지로 세지 않았습니다. 서비스 복구 후 기존 공개 목록 6페이지부터 재시도하고 첫 페이지도 재확인합니다."
+        "note": "11월 19일 공개 브라우저에서 소프트웨어 목록이 HTTP 503 점검 화면으로 표시됐습니다. 검색 도구에는 2주 전 목록이 남아 있으나 오늘 열람한 모집 페이지로 추가하지 않았습니다. 대기 후보 6b2593aa08a109fb도 원문 확인 실패로 보존합니다. 점검 종료 후 첫 페이지와 기존 5페이지 이후를 재시도합니다.\n2026-11-20 예약 갱신: 공개 검색 본문의 첫 페이지 모집 결과와 일본 알고리즘 기업 모집을 확인했으나 다음 페이지 링크가 본문에 없음. 6b2593aa08a109fb·34a5c258bf409715·d43634d7d05270e8 상세는 Cache miss, 82f11555ad75032b는 503. 원래 이어갈 6페이지 및 실제 크롬에서 정상인 별도 목록 16페이지는 보존. 추가 열람 페이지 없음.\n2026-11-23 공개 브라우저에서 HTTP503·메ンテナンス 화면으로 모집 목록이 표시되지 않았습니다. 검색 도구의 이전 수집 목록은 오늘 새 열람 페이지로 세지 않았습니다. 서비스 복구 후 기존 공개 목록 6페이지부터 재시도하고 첫 페이지도 재확인합니다.\n2026-11-24: 일반 공개 브라우저는 HTTP503 점검 안내만 표시하여 새 모집 페이지를 기록하지 않았습니다. 복구 후 공개 목록 6페이지부터 이어가고 첫 페이지도 재확인합니다. 복구 여부는 다음 실행에서 다시 확인합니다."
       },
       {
         "id": "all-industries-employee201",
@@ -8641,13 +8915,14 @@ window.dailyScan = {
         "label": "100명 이상 기준 확대·기업별 28졸 IT 공고 보완 검색",
         "startUrl": "https://job.rikunabi.com/company_jobs/725399444/?mode=intern",
         "status": "partial",
-        "checkedOn": "2026-11-20",
+        "checkedOn": "2026-11-24",
         "pages": [],
         "pending": [
-          "https://job.rikunabi.com/job_descriptions/82f11555ad75032b/"
+          "https://job.rikunabi.com/job_descriptions/82f11555ad75032b/",
+          "https://job.rikunabi.com/job_descriptions/2178881c0ef291e8/"
         ],
         "nextUrl": "",
-        "note": "일본 알고리즘 공개 기업 모집 목록 및 상세 2건을 확인. 온라인 Python 체험 상세는 조회 실패하여 대기. 기존 201명 이상 목록의 열람 기록을 100명 이상 완료로 간주하지 않음.\n2026-11-20 예약 갱신: 온라인 Python 체험 원문은 503으로 재확인 실패, 대기를 유지."
+        "note": "일본 알고리즘 공개 기업 모집 목록 및 상세 2건을 확인. 온라인 Python 체험 상세는 조회 실패하여 대기. 기존 201명 이상 목록의 열람 기록을 100명 이상 완료로 간주하지 않음.\n2026-11-20 예약 갱신: 온라인 Python 체험 원문은 503으로 재확인 실패, 대기를 유지.\n2026-11-24: 후쿠오카·28졸 IT 보완 검색에서 티아이에스 개발평가 체험 후보를 발견해 대기에 추가했습니다. 법인 인원·확정 매출·클라우드 사업·상세 신청 조건은 아직 확인하지 않았으며 목록 열람 페이지 수는 늘리지 않았습니다."
       }
     ],
     "onecareer": [
@@ -9500,11 +9775,15 @@ window.dailyScan = {
         "label": "28졸 설명회·규모 제한 해제(100명 이상 개별 검증)",
         "startUrl": "https://www.onecareer.jp/events/seminar?internalJobCategoryIds=107%2C109%2C110%2C111%2C112%2C113%2C114%2C115%2C117&lowestRating=0&highestRating=5&searchByCurrentUserGraduateYear=false&sort=time_limit_at&page=1&per=30&companiesToFollow=false&prefectures=%7B%22online%22%3Afalse%2C%22prefecture_ids%22%3A%5B%5D%7D&isOnecareerHostingEvent=false&upperLimitOfCompanyReview=5&lowerLimitOfCompanyReview=0&search_query=%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2&graduates=28%E5%B9%B4%E5%8D%92",
         "status": "partial",
-        "checkedOn": "2026-11-23",
+        "checkedOn": "2026-11-24",
         "pages": [
           {
             "url": "https://www.onecareer.jp/events/seminar?internalJobCategoryIds=107%2C109%2C110%2C111%2C112%2C113%2C114%2C115%2C117&lowestRating=0&highestRating=5&searchByCurrentUserGraduateYear=false&sort=time_limit_at&page=1&per=30&companiesToFollow=false&prefectures=%7B%22online%22%3Afalse%2C%22prefecture_ids%22%3A%5B%5D%7D&isOnecareerHostingEvent=false&upperLimitOfCompanyReview=5&lowerLimitOfCompanyReview=0&search_query=%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2&graduates=28%E5%B9%B4%E5%8D%92",
             "label": "규모 제한 없는 공개 28졸 설명회 1페이지"
+          },
+          {
+            "url": "https://www.onecareer.jp/events/seminar?internalJobCategoryIds=107%2C109%2C110%2C111%2C112%2C113%2C114%2C115%2C117&lowestRating=0&highestRating=5&searchByCurrentUserGraduateYear=false&sort=time_limit_at&page=2&per=30&companiesToFollow=false&prefectures=%7B%22online%22%3Afalse%2C%22prefecture_ids%22%3A%5B%5D%7D&isOnecareerHostingEvent=false&upperLimitOfCompanyReview=5&lowerLimitOfCompanyReview=0&search_query=%E3%82%A8%E3%83%B3%E3%82%B8%E3%83%8B%E3%82%A2&graduates=28%E5%B9%B4%E5%8D%92",
+            "label": "규모 제한 없는 공개 28졸 설명회 2페이지"
           }
         ],
         "pending": [
@@ -9529,10 +9808,51 @@ window.dailyScan = {
           "https://www.onecareer.jp/events/seminar/94726?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
           "https://www.onecareer.jp/events/seminar/95603?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
           "https://www.onecareer.jp/events/seminar/97212?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
-          "https://www.onecareer.jp/events/seminar/98559?utm_source=oc&utm_medium=event_list&utm_campaign=event_details"
+          "https://www.onecareer.jp/events/seminar/98559?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/99736?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/101835?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/95343?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/89311?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/102477?utm_source=oc&utm_medium=pr_event&utm_campaign=event_list",
+          "https://www.onecareer.jp/events/seminar/93656?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/91134?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/100749?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/100610?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/103467?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/94646?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/96638?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/103994?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/94462?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/94511?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/96802?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/99564?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/99703?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/101228?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/101414?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/101517?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/101907?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/101909?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/103036?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/103420?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/103423?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/103689?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/103690?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/103860?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/104183?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/104671?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/103947?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/104439?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/104440?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/100413?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/85960?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/91820?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/99658?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/94093?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/100719?utm_source=oc&utm_medium=event_list&utm_campaign=event_details",
+          "https://www.onecareer.jp/events/seminar/86286?utm_source=oc&utm_medium=event_list&utm_campaign=event_details"
         ],
         "nextUrl": "",
-        "note": "기존 300명 이상 조건을 제외한 공개 설명회 검색을 열었습니다. 실제 화면은 '28년졸 설명회' 목록으로 여러 업계·비IT 공고와 광고도 함께 표시되어 URL의 엔지니어 조건이 모두 적용됐다고 가정하지 않습니다. IT·엔지니어 가능 후보를 pending에 보존하고 개별 원문에서 직무·규모·매출·클라우드 조건을 확인합니다. 화면에 2페이지 버튼이 보이며 다음은 그 버튼입니다."
+        "note": "기존 300명 이상 조건을 제외한 공개 설명회 검색을 열었습니다. 실제 화면은 '28년졸 설명회' 목록으로 여러 업계·비IT 공고와 광고도 함께 표시되어 URL의 엔지니어 조건이 모두 적용됐다고 가정하지 않습니다. IT·엔지니어 가능 후보를 pending에 보존하고 개별 원문에서 직무·규모·매출·클라우드 조건을 확인합니다. 화면에 2페이지 버튼이 보이며 다음은 그 버튼입니다.\n2026-11-24: 규모 제한 없는 28졸 일반 설명회 첫 페이지를 재확인하고 화면의 2페이지 버튼으로 다음 결과를 확인했습니다(252건·9페이지 표시). 두 페이지의 IT·엔지니어 가능 후보를 대기에 추가했습니다. 여러 업계와 비IT 광고가 섞여 있어 상세에서 직무를 확인해야 합니다. 다음은 공개 3페이지 버튼이며 신규 기업은 인원·매출·클라우드 사업을 개별 검증합니다."
       }
     ],
     "gaishi": [
@@ -9541,7 +9861,7 @@ window.dailyScan = {
         "label": "28졸 IT 엔지니어·시스템 엔지니어",
         "startUrl": "https://gaishishukatsu.com/recruiting_info?order=recommend&groupedJobTypeIDs=5&groupedJobTypeIDs=4&gy=2028&allgy=false&page=1&eventStart=&eventEnd=&entryStart=&entryEnd=",
         "status": "partial",
-        "checkedOn": "2026-11-23",
+        "checkedOn": "2026-11-24",
         "pages": [
           {
             "url": "https://gaishishukatsu.com/recruiting_info?allgy=true&groupedJobTypeIDs=5&order=recommend",
@@ -9614,10 +9934,32 @@ window.dailyScan = {
           "https://gaishishukatsu.com/recruiting_info/view/15522",
           "https://gaishishukatsu.com/recruiting_info/view/15439",
           "https://gaishishukatsu.com/recruiting_info/view/15534",
-          "https://gaishishukatsu.com/recruiting_info/view/15506"
+          "https://gaishishukatsu.com/recruiting_info/view/15506",
+          "https://gaishishukatsu.com/recruiting_info/view/15069",
+          "https://gaishishukatsu.com/recruiting_info/view/15068",
+          "https://gaishishukatsu.com/recruiting_info/view/15381",
+          "https://gaishishukatsu.com/recruiting_info/view/15418",
+          "https://gaishishukatsu.com/recruiting_info/view/15189",
+          "https://gaishishukatsu.com/recruiting_info/view/14880",
+          "https://gaishishukatsu.com/recruiting_info/view/15284",
+          "https://gaishishukatsu.com/recruiting_info/view/15477",
+          "https://gaishishukatsu.com/recruiting_info/view/15371",
+          "https://gaishishukatsu.com/recruiting_info/view/15041",
+          "https://gaishishukatsu.com/recruiting_info/view/15414",
+          "https://gaishishukatsu.com/recruiting_info/view/15336",
+          "https://gaishishukatsu.com/recruiting_info/view/15335",
+          "https://gaishishukatsu.com/recruiting_info/view/15392",
+          "https://gaishishukatsu.com/recruiting_info/view/15292",
+          "https://gaishishukatsu.com/recruiting_info/view/14900",
+          "https://gaishishukatsu.com/recruiting_info/view/15139",
+          "https://gaishishukatsu.com/recruiting_info/view/15174",
+          "https://gaishishukatsu.com/recruiting_info/view/15136",
+          "https://gaishishukatsu.com/recruiting_info/view/15451",
+          "https://gaishishukatsu.com/recruiting_info/view/15456",
+          "https://gaishishukatsu.com/recruiting_info/view/14490"
         ],
         "nextUrl": "",
-        "note": "11월 19일 저장된 28졸·IT/시스템 엔지니어 검색을 공개 브라우저에서 다시 열었으나 결과 없음 화면이 표시되고 로딩 오류가 발생했습니다. 모집 결과 페이지 수는 늘리지 않았습니다. 공개 조건 메뉴에서 필터 상태를 재설정한 뒤 첫 페이지부터 재시도합니다. 15288은 금융 DX 설명회 내용·마감은 확인했으나 채용 법인 공식 사원 수가 확인되지 않아 pending에 보존합니다. 도메인 보완 검색으로 Supership 두 공고를 재확인했습니다.\n2026-11-20 예약 갱신: 저장된 28졸 두 직종 검색 URL은 도구 접근 오류, 추천 목록도 모집 행 본문 없이 표시. 새 열람 페이지 수 없음. 도메인 보완 검색으로 대기15041 기프티를 상세 확인하고 법인308명 근거로 추가. 15288 상세 접근 오류 유지. PKSHA15418의 모집 중 2~4차 마감·대상·직무·도쿄 근무를 재확인, 지난 1차 기록은 보존.\n2026-11-23: 일반 공개 브라우저에서 저장된 2028졸·IT/시스템 엔지니어 검색의 모집 결과가 정상 표시되었습니다. 화면의 2·3 버튼을 차례로 눌러 마지막 3페이지까지 서로 다른 결과를 확인하고 미심사 후보를 pending에 보존했습니다. 기존 페이지 기록은 중복 가산하지 않았습니다. 목록 순회는 마지막까지 도달했으나 대기 후보 심사가 남아 partial입니다. 15288은 검색 도구 접근 오류 지속, 15438 유니크비전은 12/2 정오 마감·12/4 온라인 설명회·AWS 직무를 확인했으나 법인 인원·확정 매출 조건 확인이 남아 보류합니다."
+        "note": "11월 19일 저장된 28졸·IT/시스템 엔지니어 검색을 공개 브라우저에서 다시 열었으나 결과 없음 화면이 표시되고 로딩 오류가 발생했습니다. 모집 결과 페이지 수는 늘리지 않았습니다. 공개 조건 메뉴에서 필터 상태를 재설정한 뒤 첫 페이지부터 재시도합니다. 15288은 금융 DX 설명회 내용·마감은 확인했으나 채용 법인 공식 사원 수가 확인되지 않아 pending에 보존합니다. 도메인 보완 검색으로 Supership 두 공고를 재확인했습니다.\n2026-11-20 예약 갱신: 저장된 28졸 두 직종 검색 URL은 도구 접근 오류, 추천 목록도 모집 행 본문 없이 표시. 새 열람 페이지 수 없음. 도메인 보완 검색으로 대기15041 기프티를 상세 확인하고 법인308명 근거로 추가. 15288 상세 접근 오류 유지. PKSHA15418의 모집 중 2~4차 마감·대상·직무·도쿄 근무를 재확인, 지난 1차 기록은 보존.\n2026-11-23: 일반 공개 브라우저에서 저장된 2028졸·IT/시스템 엔지니어 검색의 모집 결과가 정상 표시되었습니다. 화면의 2·3 버튼을 차례로 눌러 마지막 3페이지까지 서로 다른 결과를 확인하고 미심사 후보를 pending에 보존했습니다. 기존 페이지 기록은 중복 가산하지 않았습니다. 목록 순회는 마지막까지 도달했으나 대기 후보 심사가 남아 partial입니다. 15288은 검색 도구 접근 오류 지속, 15438 유니크비전은 12/2 정오 마감·12/4 온라인 설명회·AWS 직무를 확인했으나 법인 인원·확정 매출 조건 확인이 남아 보류합니다.\n2026-11-24: 28졸·IT/시스템 엔지니어 공개 목록 1페이지부터 화면의 2·3 버튼을 차례로 눌러 마지막 3페이지까지 재확인했습니다. 기존 이력은 중복 가산하지 않고 미심사 후보만 추가 보존했습니다. 상세 심사가 남아 전체 완료가 아닙니다."
       },
       {
         "id": "engineer-featured",
@@ -9653,7 +9995,7 @@ window.dailyScan = {
         "label": "기업 공식 28졸 엔지니어 신입·선고 확인",
         "startUrl": "https://cybozu.co.jp/recruit/entry/newgrad/cloudplatform-engineer2028.html",
         "status": "partial",
-        "checkedOn": "2026-11-23",
+        "checkedOn": "2026-11-24",
         "pages": [
           {
             "url": "https://cybozu.co.jp/recruit/entry/newgrad/cloudplatform-engineer2028.html",
@@ -9775,7 +10117,7 @@ window.dailyScan = {
           "https://internet.gmo/recruit_news/article/69/"
         ],
         "nextUrl": "",
-        "note": "기업별 공개 신입·선고 페이지를 보완 확인했습니다. 등록된 공고의 대상·직무·사원 수를 확인했고, 예약 일정이 마이페이지에서만 공개되는 경우 공고 요약에 표시했습니다. pending은 28졸 선고 접수 상태·채용 법인 또는 단독 사원 수 확인이 남은 공식 안내입니다. 전체 사이트 순회 완료를 뜻하지 않습니다. 소니네트워크커뮤니케이션즈는 공식 프로필 접근 제한, 히타치사회정보서비스는 그룹 합산 인원만 확인되어 보류했습니다. 2026-11-19 사용자 요청으로 근거가 있는 근사 인원·채용 사이트 인원 사용을 허용했습니다. 소니네트워크커뮤니케이션즈 약 800명과 히타치사회정보서비스 약 2,820명으로 보류를 해제하고 28졸 SE 모집을 등록했습니다.\n2026-11-20 예약 갱신: 클래스메소드·서버웍스·사이보우즈 클라우드 기반 28졸 공식 모집을 재확인. 실제 확인한 세 항목만 확인일 변경. 사이보우즈는 연중 접수, AWS·클라우드 등 기술 내용은 원문과 일치. GMO인터넷28졸 엔지니어 본선고 안내를 발견했으나 별도 상세·법인 인원 확인은 남아 pending에 추가.\n2026-11-23 클래스메소드28졸 AWS 개발·인프라 모집, 서버웍스28년4월입사 AWS 신입 설명회(11~12월 온라인), 사이보우즈28졸 클라우드 기반 SRE 모집의 대상·직무·접수 경로를 재확인했습니다. 공개 신청 마감일이 없어 날짜는 비워 두고 실제 재확인한 세 항목만 verifiedOn을 갱신했습니다."
+        "note": "기업별 공개 신입·선고 페이지를 보완 확인했습니다. 등록된 공고의 대상·직무·사원 수를 확인했고, 예약 일정이 마이페이지에서만 공개되는 경우 공고 요약에 표시했습니다. pending은 28졸 선고 접수 상태·채용 법인 또는 단독 사원 수 확인이 남은 공식 안내입니다. 전체 사이트 순회 완료를 뜻하지 않습니다. 소니네트워크커뮤니케이션즈는 공식 프로필 접근 제한, 히타치사회정보서비스는 그룹 합산 인원만 확인되어 보류했습니다. 2026-11-19 사용자 요청으로 근거가 있는 근사 인원·채용 사이트 인원 사용을 허용했습니다. 소니네트워크커뮤니케이션즈 약 800명과 히타치사회정보서비스 약 2,820명으로 보류를 해제하고 28졸 SE 모집을 등록했습니다.\n2026-11-20 예약 갱신: 클래스메소드·서버웍스·사이보우즈 클라우드 기반 28졸 공식 모집을 재확인. 실제 확인한 세 항목만 확인일 변경. 사이보우즈는 연중 접수, AWS·클라우드 등 기술 내용은 원문과 일치. GMO인터넷28졸 엔지니어 본선고 안내를 발견했으나 별도 상세·법인 인원 확인은 남아 pending에 추가.\n2026-11-23 클래스메소드28졸 AWS 개발·인프라 모집, 서버웍스28년4월입사 AWS 신입 설명회(11~12월 온라인), 사이보우즈28졸 클라우드 기반 SRE 모집의 대상·직무·접수 경로를 재확인했습니다. 공개 신청 마감일이 없어 날짜는 비워 두고 실제 재확인한 세 항목만 verifiedOn을 갱신했습니다.\n2026-11-24: 클래스메소드28졸 AWS 개발·인프라, 서버웍스28년4월입사 AWS 설명회, 사이보우즈28졸 클라우드 기반 SRE, JBS28졸 선고 연계 설명회 및 CEC28졸 SE 모집의 대상·내용·접수 경로를 원문에서 재확인했습니다. 신청 마감일 미공개는 날짜를 비워 유지했습니다. 확인한 5개 항목만 verifiedOn을 갱신했습니다. JBS 인원은 공식 유가증권보고서의 법인 단독2,759명으로 정정했습니다."
       },
       {
         "id": "employee100-supplement-20261120",
@@ -9836,22 +10178,22 @@ window.dailyScan = {
     {
       "company": "일본비즈니스시스템즈(JBS)",
       "recruitUrl": "https://recruit.jbs.co.jp/newgraduate/event/senko/",
-      "recruitStatus": "28졸 본선고 연계 온라인 설명회 예약 접수 확인. 기존 보드 공고에서 지원 가능."
+      "recruitStatus": "2026-11-24 기존28졸 선고 연계 설명회를 재확인하고, 마이나비의 Copilot 직무 체험·업계 이해·직원 좌담회 3건을 추가했습니다. 법인 단독 인원은2025년9월말2,759명으로 그룹합산2,839명과 구분했습니다."
     },
     {
       "company": "CEC",
       "recruitUrl": "https://recruit.cec-ltd.co.jp/recruit/requirements.html",
-      "recruitStatus": "28졸 SE 모집 및 마이나비2028 엔트리 안내 확인. 기존 보드 공고에서 상세 확인 가능."
+      "recruitStatus": "2026-11-24 공식28졸 SE 모집을 재확인하고 마이나비의 제안·개발 체험 2건을 추가했습니다. 리더 과정은 개최 기간과 마감 연도 불일치로 대기합니다."
     }
   ],
   "foreignHiringResearch": {
-    "checkedOn": "2026-11-23",
+    "checkedOn": "2026-11-24",
     "companyCount": 87,
     "counts": {
       "confirmed": 28,
       "group_only": 5,
-      "unknown": 44,
-      "policy_only": 8,
+      "unknown": 42,
+      "policy_only": 10,
       "none_reported": 1,
       "not_recruiting": 1
     },
