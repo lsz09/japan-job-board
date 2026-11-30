@@ -1,5 +1,5 @@
 window.dailyScan = {
-  "checkedAt": "2026-11-29T04:38:15.000Z",
+  "checkedAt": "2026-11-30T02:25:47.000Z",
   "sources": {
     "mynavi": "partial",
     "rikunabi": "partial",
@@ -2277,7 +2277,7 @@ window.dailyScan = {
       "url": "https://careers.classmethod.jp/requirements/new-graduate2028-engineer/",
       "employeeCount": 621,
       "companySizeUrl": "https://classmethod.jp/company/finance/",
-      "verifiedOn": "2026-11-29",
+      "verifiedOn": "2026-11-30",
       "audience": "2028년 3월 대학·단기대학·전문학교 등 졸업 예정자. 전공 무관이며 프로그래밍 학습·언어 사용 경험과 Git 등 버전 관리 도구의 기본 경험이 필요합니다.",
       "summary": "AWS 등 클라우드 환경의 인프라를 설계·구축·운영하고 웹 앱 개발과 고객 요구사항 정의에도 참여합니다. 공개 채용 페이지에 신청 마감일은 표시되지 않습니다."
     },
@@ -2296,7 +2296,7 @@ window.dailyScan = {
       "url": "https://www.serverworks.co.jp/recruit/guideline-newgraduate/",
       "employeeCount": 367,
       "companySizeUrl": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Y5TF.pdf",
-      "verifiedOn": "2026-11-29",
+      "verifiedOn": "2026-11-30",
       "audience": "2028년 4월 정규직 입사가 가능하고 단기대학 졸업에 상응하는 학력 이상인 사람. 고등전문학교 본과와 2년제 전문학교를 포함하며 전공 무관입니다.",
       "summary": "AWS 설계·구축·운영 직무를 포함한 신입 채용 온라인 설명회입니다. 공개 페이지에서 11~12월 개최일을 안내하며 신청 마감일은 표시하지 않습니다. 설명회 후 선고에 진입할 수 있습니다."
     },
@@ -3068,7 +3068,7 @@ window.dailyScan = {
         "online"
       ],
       "location": "도쿄·나고야·오사카·히로시마·마쓰야마·후쿠오카 또는 일본 국내 자택(팀별 협의)",
-      "verifiedOn": "2026-11-29",
+      "verifiedOn": "2026-11-30",
       "audience": "2028년 4월 입사가 가능하고 입사 시 취업 경력이 1년 미만인 지원자. UNIX 명령어 기초·프로그래밍 경험·Git/GitHub 사용 경험이 필요합니다.",
       "summary": "cybozu.com 클라우드 기반의 SRE, 데이터스토어, 네트워크·데이터센터 분야를 담당합니다. 연중 접수하며 공개된 신청 마감일은 없습니다.",
       "employeeCountAsOf": "2025-12"
@@ -3313,7 +3313,7 @@ window.dailyScan = {
         "online"
       ],
       "location": "온라인(라이브 / 녹화)",
-      "verifiedOn": "2026-11-29",
+      "verifiedOn": "2026-11-30",
       "audience": "2025년 3월~2028년 3월 대학·대학원·고전·전문학교 졸업(예정)자 또는 취업 경력 3년 미만인 지원자. 전공 불문이며 외국인은 업무상 일본어 의사소통이 필요합니다.",
       "summary": "2026년 10월 29일부터 신청을 받는 선고 연계 회사설명회입니다. 라이브 또는 녹화 방식으로 회사와 IT 엔지니어 직무를 알아보고 이후 전형 안내를 받습니다. 개별 일정은 마이페이지에서 확인합니다.",
       "employeeCountAsOf": "2025-09"
@@ -3488,7 +3488,7 @@ window.dailyScan = {
         "nationwide"
       ],
       "location": "수도권 및 일본 내 사업장",
-      "verifiedOn": "2026-11-29",
+      "verifiedOn": "2026-11-30",
       "audience": "2028년 3월 대학·대학원·고전 졸업·수료 예정자, 전공 불문. 종합직 중 시스템 엔지니어 지원 대상입니다.",
       "summary": "공식 28졸 SE 모집요강에서 엔트리→회사설명회→적성검사·면접 절차를 안내합니다. 선고 예약 일정과 신청 마감일은 공개되지 않았으며 마이나비 또는 공식 지원 경로에서 개별 안내를 확인해야 합니다.",
       "employeeCountAsOf": "2026-01"
@@ -4355,8 +4355,8 @@ window.dailyScan = {
       "foreignHiring": {
         "status": "policy_only",
         "scope": "current_policy",
-        "reason": "일본 공식 경력 채용 FAQ에서 국적 제한이 없다고 명시합니다. 이 자료만으로 일본 법인 신입 채용 실적까지 확인하지 않았습니다.",
-        "checkedOn": "2026-11-21",
+        "reason": "2026-11-30 일본 공식 경험자 채용 FAQ에서 성별·국적·연령 등에 제한을 두지 않고 스킬·경험으로 선발한다고 재확인했습니다. 이는 경력 지원 방침이며 일본 채용 법인 신입/경력의 실제 외국인 입사·재직 사례나 인원을 확정하는 자료는 아니므로 policy_only를 유지합니다.",
+        "checkedOn": "2026-11-30",
         "reviewUrls": [
           "https://www.accenture.com/jp-ja/careers/explore-careers/area-of-interest/journey-to-accenture",
           "https://www.accenture.com/es-es/careers/jobdetails?id=R00334435_ja",
@@ -4408,8 +4408,8 @@ window.dailyScan = {
       "foreignHiring": {
         "status": "unknown",
         "scope": "unknown",
-        "reason": "대학 취업 플랫폼에는 외국인 유학생 ‘모집 없음’이 표시됩니다. 현재 유학생 모집 안내와 과거 채용 실적은 별개이며, 후쿠오카은행의 실적은 추가 확인이 필요합니다.",
-        "checkedOn": "2026-11-21",
+        "reason": "2025년도 대학 합동기업설명회 자료에 외국인 유학생 ‘모집 없음’이 표시됩니다. 해당 행사 안내의 범위이며 과거 외국인 전체 채용 이력 없음이나 현재 영구 미채용으로 확대하지 않습니다.2026-11-30 은행 공식 도메인 검색에서 나온 외국인 직원 비율·채용 자료는 융자 대상 고객사의 사례로, 은행 자체 실적에 적용하지 않았습니다. 은행 채용 법인의 실제 입사·재직 근거는 추가 확인이 필요합니다.",
+        "checkedOn": "2026-11-30",
         "reviewUrls": [
           "https://www.fukuokabank.co.jp/pdf/20230929_release1.pdf",
           "https://www.fukuokabank.co.jp/pdf/20240229_release.pdf",
@@ -4430,16 +4430,21 @@ window.dailyScan = {
       "business": "통신망과 기업용 정보시스템의 설계·개발·운영을 맡고 클라우드와 AI 솔루션을 제공합니다.",
       "url": "https://www.docomosolutions.co.jp/corporate/outline/",
       "foreignHiring": {
-        "status": "unknown",
-        "scope": "unknown",
-        "reason": "해당 기업의 공식 도메인과 공개 채용 자료를 검색했지만, 채용 법인 단독의 외국인 채용 인원·입사 또는 재직 사례를 확인하지 못했습니다. 공개 근거 미확보이며 이력 없음이나 지원 불가로 단정하지 않습니다.",
-        "checkedOn": "2026-11-21",
+        "status": "policy_only",
+        "scope": "current_policy",
+        "reason": "2026-11-30 공식 채용 Women 페이지에 국적·종교·성별 등에 관계없이 다양한 인재의 활약을 추진한다고 명시돼 있습니다. 경험자 채용 안내와 공식 도메인 검색에서는 해당 일본 채용 법인의 실제 외국인 입사·재직 인원이나 신입/경력 사례를 확보하지 못했습니다. 다양성 방침만 확인해 policy_only로 표시하며 해외 벤더와의 협업 사례를 자사 외국인 재직 실적으로 적용하지 않습니다.",
+        "checkedOn": "2026-11-30",
         "reviewUrls": [
           "https://www.docomosolutions.co.jp/employ/recruit/women/",
           "https://www.docomosolutions.co.jp/employ/recruit/work/project02.html",
           "https://www.docomosolutions.co.jp/employ/career/message/"
         ],
-        "evidence": [],
+        "evidence": [
+          {
+            "url": "https://www.docomosolutions.co.jp/employ/recruit/women/",
+            "label": "공식 채용 사이트·국적에 관계없는 다양성 존중 방침"
+          }
+        ],
         "searchScope": "공식 도메인·기업명과 외국인/외국 국적 채용·직원 키워드의 공개 검색"
       }
     },
@@ -6165,7 +6170,7 @@ window.dailyScan = {
         "label": "28졸 IT 계열 인턴십·직무 체험",
         "startUrl": "https://job.mynavi.jp/28/pc/corpinfo/displayCorpSearchByIs/doSearchOther?isCourseOccupationCd=9",
         "status": "partial",
-        "checkedOn": "2026-11-29",
+        "checkedOn": "2026-11-30",
         "pages": [
           {
             "url": "https://job.mynavi.jp/28/pc/corpinfo/displayCorpSearchByIs/doSearchOther?isCourseOccupationCd=9",
@@ -6322,6 +6327,10 @@ window.dailyScan = {
           {
             "url": "https://job.mynavi.jp/28/pc/corpinfo/searchCorpListByIs/doSpecifiedPage",
             "label": "IT 계열 체험 39페이지 (공개 번호 이동)"
+          },
+          {
+            "url": "https://job.mynavi.jp/28/pc/corpinfo/searchCorpListByIs/doSpecifiedPage",
+            "label": "IT 계열 체험 40페이지 (공개 번호 이동)"
           }
         ],
         "pending": [
@@ -8167,10 +8176,68 @@ window.dailyScan = {
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=kqNwW&corpId=110532",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=bFhY-&corpId=110532",
           "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=vkh11&corpId=110532",
-          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Z4Kd7&corpId=85888"
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Z4Kd7&corpId=85888",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Asns0&corpId=88089",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=MmSud&corpId=84441",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=WgVul&corpId=77832",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=emf1v&corpId=84912",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=7Q0lY&corpId=231729",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=-o6-X&corpId=231729",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=WDAy2&corpId=231729",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=7Hhd-&corpId=250573",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=prH6z&corpId=250573",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=ZxWVV&corpId=250573",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=pFCIa&corpId=54613",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=5KmEO&corpId=242754",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=VomOq&corpId=73078",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=TDwI7&corpId=234546",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=AZSWX&corpId=294623",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=sv7eQ&corpId=294623",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=nJXRz&corpId=112682",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=ExiLW&corpId=103506",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=LWkqo&corpId=96948",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=nzeWs&corpId=96948",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=BoKo1&corpId=96948",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=a5ugf&corpId=86079",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=yNXuY&corpId=83023",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=gAqGV&corpId=83023",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=j1uu0&corpId=207828",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=OJYy0&corpId=79618",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=jHTsa&corpId=57723",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=TY40q&corpId=57723",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=fNuL2&corpId=74176",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=3jzWW&corpId=73200",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=xdwbW&corpId=73200",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=JNppX&corpId=211489",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=SRruH&corpId=64222",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=M8dZY&corpId=92130",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=MhPPo&corpId=66086",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=xiDtI&corpId=299277",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=wFLhz&corpId=299277",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=xmJxl&corpId=12868",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=qaPwh&corpId=219091",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=svokW&corpId=77405",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=m6QWD&corpId=269907",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=TsDaO&corpId=55259",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=0Z-g-&corpId=217239",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=nJhA6&corpId=217239",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=LCIys&corpId=217239",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=bLbRa&corpId=52344",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=B4n6X&corpId=52344",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Kj8Yv&corpId=52344",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=02WCa&corpId=227609",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=QGgdo&corpId=268124",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=8oSco&corpId=268124",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=7u06m&corpId=223006",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=qh2HI&corpId=98862",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=X2xm1&corpId=241076",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=UR8TD&corpId=238821",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=-PsHm&corpId=238821",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=Nklw-&corpId=74089",
+          "https://job.mynavi.jp/28/pc/corpinfo/displayInternship/index?optNo=o02MW&corpId=88390"
         ],
         "nextUrl": "https://job.mynavi.jp/28/pc/corpinfo/displayCorpSearchByIs/doSearchOther?isCourseOccupationCd=9",
-        "note": "11월 19일 첫 페이지를 재확인하고 공개 번호를 따라 31~34페이지의 서로 다른 모집 결과를 열었습니다. 각 페이지 후보 링크를 pending에 보존했습니다. 다음은 35페이지입니다. 31페이지 료모 시스템즈와 컴퓨터 매니지먼트 상세를 확인했으나 법인 단독 사원 수 확인이 남아 대기합니다. ALSOK OcoT2·GqRA3는 그룹 모집의 실제 IT 직무와 법인별 사원 수 확인이 남았습니다.\n2026-11-20 예약 갱신: 규모 제한 없는 IT 체험 첫 페이지의 공개 검색 본문을 재확인(1,388사·47페이지 표시). 사쿠라 정보시스템의 체험·설명회 2건을 상세 확인·추가. 번호와 다음 30사 표시는 있으나 검색 도구에서 실행 가능한 페이지 링크로 제공되지 않아 35페이지 이동은 확인하지 못함. 새 열람 페이지를 추가하지 않았고 다음은 공개 브라우저에서 35페이지. 첫 페이지 다른 후보는 기존 pending에서 계속 검토하며 이번에 전부 심사하지 않음.\n2026-11-23: 규모 제한 없는 공개 IT 체험 목록 첫 페이지와 화면에 표시된 번호를 따라 10·14·18·22·26·30·34·35페이지의 모집 결과를 확인했습니다(1,371사·46페이지). 저장된 1~34페이지 이력은 중복 가산하지 않고 35페이지만 추가했습니다. 열람한 페이지의 미심사 후보는 pending에 보존했습니다. 다음은 동일 공개 목록의 36페이지이며 아직 전체 후보 심사 전입니다.\n2026-11-24: 규모 제한 없는 IT 체험 목록(1,370사·46페이지)의 첫 페이지와 공개 번호 10·14·18·22·26·30·34를 거쳐 저장된 다음 위치 36페이지의 서로 다른 모집 결과를 확인했습니다. 36페이지만 새 이력으로 추가하고 각 열람 페이지의 미확인 후보를 보존했습니다. 다음은 공개 목록의 37페이지이며 상세 대기가 남아 partial입니다.\n2026-11-25: 규모 제한 없는 IT 체험 목록 첫 페이지와 공개 번호 10·14·18·22·26·30·34·37페이지의 서로 다른 모집 결과를 확인했습니다(1,381사·47페이지). 37페이지만 새 이력으로 추가했습니다. 열람 페이지의 상세 미심사 링크를 대기에 보존했고 기존 심사 대기도 유지했습니다. 다음은 공개 목록 38페이지입니다. 목록의 기업 순서가 바뀌어 이전 이력은 현재 페이지별 완전 심사를 뜻하지 않습니다.\n2026-11-27: 일반 크롬에서 규모 제한 없는 IT 체험 첫 페이지(1,370사·46페이지) 및 공개 번호10·14·18·22·26·30·34를 거쳐38페이지의 서로 다른 모집 결과를 확인했습니다. 38페이지만 추가하고 실제 열람 페이지의 모든 미심사 코스 링크를 대기에 보존했습니다. 다음은39페이지입니다. IIJ YBWOB 상세는 여름 개최와2027-02-28 신청 마감이 함께 남아 미래 회차를 확정하지 못해 대기를 유지합니다.\n2026-11-29: 규모 제한 없는 IT 직무 체험 첫 페이지(1,369사·46페이지)와 공개 번호10·14·18·22·26·30·34·38을 거쳐39페이지의 서로 다른 모집 결과를 확인했습니다. 기존1~38페이지는 중복 가산하지 않고39페이지만 새 이력으로 추가했습니다. 오늘 실제 열람한 모든 페이지의 미심사 코스 링크를 대기에 보존했습니다. 다음은 같은 공개 목록의40페이지입니다. 저장된 ALSOK GqRA3 상세의28졸 이상 대상·온라인 AI/IoT 보안 R&D 상품·서비스 기획 체험은 확인했으나 그룹 모집의 채용 법인·단독 매출·클라우드 사업 확인이 남아 대기를 유지합니다."
+        "note": "11월 19일 첫 페이지를 재확인하고 공개 번호를 따라 31~34페이지의 서로 다른 모집 결과를 열었습니다. 각 페이지 후보 링크를 pending에 보존했습니다. 다음은 35페이지입니다. 31페이지 료모 시스템즈와 컴퓨터 매니지먼트 상세를 확인했으나 법인 단독 사원 수 확인이 남아 대기합니다. ALSOK OcoT2·GqRA3는 그룹 모집의 실제 IT 직무와 법인별 사원 수 확인이 남았습니다.\n2026-11-20 예약 갱신: 규모 제한 없는 IT 체험 첫 페이지의 공개 검색 본문을 재확인(1,388사·47페이지 표시). 사쿠라 정보시스템의 체험·설명회 2건을 상세 확인·추가. 번호와 다음 30사 표시는 있으나 검색 도구에서 실행 가능한 페이지 링크로 제공되지 않아 35페이지 이동은 확인하지 못함. 새 열람 페이지를 추가하지 않았고 다음은 공개 브라우저에서 35페이지. 첫 페이지 다른 후보는 기존 pending에서 계속 검토하며 이번에 전부 심사하지 않음.\n2026-11-23: 규모 제한 없는 공개 IT 체험 목록 첫 페이지와 화면에 표시된 번호를 따라 10·14·18·22·26·30·34·35페이지의 모집 결과를 확인했습니다(1,371사·46페이지). 저장된 1~34페이지 이력은 중복 가산하지 않고 35페이지만 추가했습니다. 열람한 페이지의 미심사 후보는 pending에 보존했습니다. 다음은 동일 공개 목록의 36페이지이며 아직 전체 후보 심사 전입니다.\n2026-11-24: 규모 제한 없는 IT 체험 목록(1,370사·46페이지)의 첫 페이지와 공개 번호 10·14·18·22·26·30·34를 거쳐 저장된 다음 위치 36페이지의 서로 다른 모집 결과를 확인했습니다. 36페이지만 새 이력으로 추가하고 각 열람 페이지의 미확인 후보를 보존했습니다. 다음은 공개 목록의 37페이지이며 상세 대기가 남아 partial입니다.\n2026-11-25: 규모 제한 없는 IT 체험 목록 첫 페이지와 공개 번호 10·14·18·22·26·30·34·37페이지의 서로 다른 모집 결과를 확인했습니다(1,381사·47페이지). 37페이지만 새 이력으로 추가했습니다. 열람 페이지의 상세 미심사 링크를 대기에 보존했고 기존 심사 대기도 유지했습니다. 다음은 공개 목록 38페이지입니다. 목록의 기업 순서가 바뀌어 이전 이력은 현재 페이지별 완전 심사를 뜻하지 않습니다.\n2026-11-27: 일반 크롬에서 규모 제한 없는 IT 체험 첫 페이지(1,370사·46페이지) 및 공개 번호10·14·18·22·26·30·34를 거쳐38페이지의 서로 다른 모집 결과를 확인했습니다. 38페이지만 추가하고 실제 열람 페이지의 모든 미심사 코스 링크를 대기에 보존했습니다. 다음은39페이지입니다. IIJ YBWOB 상세는 여름 개최와2027-02-28 신청 마감이 함께 남아 미래 회차를 확정하지 못해 대기를 유지합니다.\n2026-11-29: 규모 제한 없는 IT 직무 체험 첫 페이지(1,369사·46페이지)와 공개 번호10·14·18·22·26·30·34·38을 거쳐39페이지의 서로 다른 모집 결과를 확인했습니다. 기존1~38페이지는 중복 가산하지 않고39페이지만 새 이력으로 추가했습니다. 오늘 실제 열람한 모든 페이지의 미심사 코스 링크를 대기에 보존했습니다. 다음은 같은 공개 목록의40페이지입니다. 저장된 ALSOK GqRA3 상세의28졸 이상 대상·온라인 AI/IoT 보안 R&D 상품·서비스 기획 체험은 확인했으나 그룹 모집의 채용 법인·단독 매출·클라우드 사업 확인이 남아 대기를 유지합니다.\n2026-11-30: 규모 제한 없는 IT 체험 첫 페이지(1,365사·46페이지)와 화면에서 확인한 공개 번호10·14·18·22·26·30·34·38·40페이지의 서로 다른 모집 결과를 확인했습니다. 기존 이력은 중복 가산하지 않고40페이지만 추가했습니다. 오늘 열람한 전 페이지의 미심사 코스 링크를 대기에 보존했습니다. 목록 순서가 바뀌어 과거 페이지별 완전 심사를 뜻하지 않습니다. 다음은 동일 공개 목록의41페이지입니다. 대기 sYxrl(테크노프로 IT 5일 Python체험)은2028졸 이상·12/10 마감이지만 개최는8/31~9/4·9/7~11만 남아 향후 회차·채용 법인 단독 매출 확인이 필요하므로 보류를 유지합니다."
       },
       {
         "id": "it-research",
@@ -9358,7 +9425,7 @@ window.dailyScan = {
         "label": "28졸 소프트웨어 개발·규모 제한 없는 공개 목록 새 순회",
         "startUrl": "https://job.rikunabi.com/job_search/indu2-2204/",
         "status": "partial",
-        "checkedOn": "2026-11-29",
+        "checkedOn": "2026-11-30",
         "pages": [
           {
             "url": "https://job.rikunabi.com/job_search/indu2-2204/",
@@ -9859,10 +9926,26 @@ window.dailyScan = {
           "https://job.rikunabi.com/job_descriptions/6a88269415ad6427/",
           "https://job.rikunabi.com/job_descriptions/0538d0af5578c788/",
           "https://job.rikunabi.com/job_descriptions/273a1d49a78e386a/",
-          "https://job.rikunabi.com/job_descriptions/6058dd0f053b5ff7/"
+          "https://job.rikunabi.com/job_descriptions/6058dd0f053b5ff7/",
+          "https://job.rikunabi.com/job_descriptions/66ce6a97e696b4ea/",
+          "https://job.rikunabi.com/job_descriptions/76d05a93497996bf/",
+          "https://job.rikunabi.com/job_descriptions/293b729f8891fe43/",
+          "https://job.rikunabi.com/job_descriptions/bff41b6d927d5c47/",
+          "https://job.rikunabi.com/job_descriptions/0c710fcd381f472b/",
+          "https://job.rikunabi.com/job_descriptions/4773f0e02da27135/",
+          "https://job.rikunabi.com/job_descriptions/b0191ceea5710583/",
+          "https://job.rikunabi.com/job_descriptions/185228361dea754d/",
+          "https://job.rikunabi.com/job_descriptions/5d9e30e5f34113a6/",
+          "https://job.rikunabi.com/job_descriptions/34a5c258bf409715/",
+          "https://job.rikunabi.com/job_descriptions/370a42b2b9a2ead1/",
+          "https://job.rikunabi.com/job_descriptions/42e65b7e5311fc2f/",
+          "https://job.rikunabi.com/job_descriptions/5643c1d90b44f896/",
+          "https://job.rikunabi.com/job_descriptions/9b5d6beee41b8114/",
+          "https://job.rikunabi.com/job_descriptions/6185fa6c145df833/",
+          "https://job.rikunabi.com/job_descriptions/671377cec5784dcc/"
         ],
-        "nextUrl": "https://job.rikunabi.com/job_search/indu2-2204/?cursor=AGQAAQBkAAAAAAAAAAAAAAACaCbU1QECAREkERnTivE1u6KnHcrwF5yaBAC9G%2BI7m4JXAHMfmuvR5mCUAwXoX4yFhtSyKebqoPYlzYp9%2FAggiW5dnEhwIhzRTYLCPVxbypkHSw4CP%2FTzxiz2uzgKg1k%2FdfZdiSYG2PUVPjAFBOavfL0629T7t%2F5seg%3D%3D",
-        "note": "일반 크롬에서 28졸 소프트웨어 개발 공개 목록 접속이 정상화되어 다음 버튼을 차례로 눌러 1~3페이지의 서로 다른 결과를 확인했습니다. 조회 중 전체 표시가 394건 이상에서390건 이상으로 바뀌었습니다. 규모 필터 없이100명 이상 기업을 개별 심사합니다. IT 상세와 법인 인원·매출·클라우드 심사가 남은 링크를 넓게 대기에 보존했습니다(목록 하단 공개 추천 링크 포함). 다음은 같은 목록의 다음 버튼으로4페이지입니다. 옛5페이지·201명 이상15페이지 기록과 다른 현재 순회이며 전체 완료 아님.\n2026-11-27: 일반 크롬의 공개 다음 버튼을 순서대로 따라 1~4페이지(1~100·101~200·201~300·301~351)의 서로 다른 모집 결과를 확인했습니다. 전체 표시는353건 이상에서350건 이상으로 변했습니다. 4페이지만 새 이력으로 추가하고 오늘 열람한 전 페이지의 미심사 상세 링크(하단 공개 추천 포함)를 대기에 보존했습니다. 4페이지가 현재 번호상 마지막이나 상세 대기가 남아 partial입니다. 저장된 c4d830fefd945768 상세는 검색 도구 접근 실패로 보존합니다. 다음은 첫 페이지 재확인 및 대기 후보의 인원·매출·직무·클라우드 심사입니다.\n2026-11-29: 규모 제한 없는28졸 소프트웨어 목록 첫 페이지의 실제 모집 결과(347건 이상·1~100번째)를 확인하고 미심사 상세·하단 추천 링크를 대기에 보존했습니다. 오늘 새 페이지는 가산하지 않았습니다. 현재 첫 페이지의 공개 다음 링크를 저장했으며, 이전4페이지 마지막 도달 기록과 남은 상세 검토는 유지합니다. 대기 c4d830fefd945768은 원문에서 제조 설계개발 워크·개최2026년10월만 표시되고 향후 회차가 확인되지 않아 신규 등록하지 않고 해당 대기 검토를 마쳤습니다."
+        "nextUrl": "",
+        "note": "일반 크롬에서 28졸 소프트웨어 개발 공개 목록 접속이 정상화되어 다음 버튼을 차례로 눌러 1~3페이지의 서로 다른 결과를 확인했습니다. 조회 중 전체 표시가 394건 이상에서390건 이상으로 바뀌었습니다. 규모 필터 없이100명 이상 기업을 개별 심사합니다. IT 상세와 법인 인원·매출·클라우드 심사가 남은 링크를 넓게 대기에 보존했습니다(목록 하단 공개 추천 링크 포함). 다음은 같은 목록의 다음 버튼으로4페이지입니다. 옛5페이지·201명 이상15페이지 기록과 다른 현재 순회이며 전체 완료 아님.\n2026-11-27: 일반 크롬의 공개 다음 버튼을 순서대로 따라 1~4페이지(1~100·101~200·201~300·301~351)의 서로 다른 모집 결과를 확인했습니다. 전체 표시는353건 이상에서350건 이상으로 변했습니다. 4페이지만 새 이력으로 추가하고 오늘 열람한 전 페이지의 미심사 상세 링크(하단 공개 추천 포함)를 대기에 보존했습니다. 4페이지가 현재 번호상 마지막이나 상세 대기가 남아 partial입니다. 저장된 c4d830fefd945768 상세는 검색 도구 접근 실패로 보존합니다. 다음은 첫 페이지 재확인 및 대기 후보의 인원·매출·직무·클라우드 심사입니다.\n2026-11-29: 규모 제한 없는28졸 소프트웨어 목록 첫 페이지의 실제 모집 결과(347건 이상·1~100번째)를 확인하고 미심사 상세·하단 추천 링크를 대기에 보존했습니다. 오늘 새 페이지는 가산하지 않았습니다. 현재 첫 페이지의 공개 다음 링크를 저장했으며, 이전4페이지 마지막 도달 기록과 남은 상세 검토는 유지합니다. 대기 c4d830fefd945768은 원문에서 제조 설계개발 워크·개최2026년10월만 표시되고 향후 회차가 확인되지 않아 신규 등록하지 않고 해당 대기 검토를 마쳤습니다.\n2026-11-30: 28졸 소프트웨어 공개 첫 페이지의 실제 모집 결과(351건 이상·1~100번째)를 확인했습니다. 하단 공개 추천을 포함한 미심사 후보를 대기에 보존하고 새 페이지는 가산하지 않았습니다. 대기 acae7df13f7d0fa7 CTC테크놀로지의28졸·문리불문·온라인2시간 IT인프라 직무 체험·2026-12-31 신청 마감을 원문에서 확인했습니다. 회사 공식 개요에는 사원 수가 공개되지만 단독 연매출 근거가 확보되지 않아 새 조건을 통과한 공고로 등록하지 않고 보류합니다. 이전에 검토한10월 개최 c4d830fefd945768을 첫 페이지에 다시 보았으나 새 후보로 재등록하지 않았습니다. 이전4페이지 마지막 도달 이력은 보존하며 현재 다음 버튼과 상세 후보부터 이어갑니다."
       }
     ],
     "onecareer": [
@@ -10799,7 +10882,7 @@ window.dailyScan = {
         "label": "28졸·엔지니어 키워드 설명회·규모 제한 없는 공개 검색",
         "startUrl": "https://www.onecareer.jp/events/seminar?search_query=エンジニア&graduates=28年卒",
         "status": "partial",
-        "checkedOn": "2026-11-29",
+        "checkedOn": "2026-11-30",
         "pages": [
           {
             "url": "https://www.onecareer.jp/events/seminar?search_query=エンジニア&graduates=28年卒",
@@ -10867,10 +10950,31 @@ window.dailyScan = {
           "https://www.onecareer.jp/events/seminar/86599",
           "https://www.onecareer.jp/events/seminar/104439",
           "https://www.onecareer.jp/events/seminar/104440",
-          "https://www.onecareer.jp/events/seminar/98559"
+          "https://www.onecareer.jp/events/seminar/98559",
+          "https://www.onecareer.jp/events/seminar/91208",
+          "https://www.onecareer.jp/events/seminar/92177",
+          "https://www.onecareer.jp/events/seminar/96958",
+          "https://www.onecareer.jp/events/seminar/102068",
+          "https://www.onecareer.jp/events/seminar/94093",
+          "https://www.onecareer.jp/events/seminar/103441",
+          "https://www.onecareer.jp/events/seminar/103816",
+          "https://www.onecareer.jp/events/seminar/103817",
+          "https://www.onecareer.jp/events/seminar/103818",
+          "https://www.onecareer.jp/events/seminar/103948",
+          "https://www.onecareer.jp/events/seminar/104569",
+          "https://www.onecareer.jp/events/seminar/90196",
+          "https://www.onecareer.jp/events/seminar/95343",
+          "https://www.onecareer.jp/events/seminar/93656",
+          "https://www.onecareer.jp/events/seminar/100338",
+          "https://www.onecareer.jp/events/seminar/100610",
+          "https://www.onecareer.jp/events/seminar/103454",
+          "https://www.onecareer.jp/events/seminar/103291",
+          "https://www.onecareer.jp/events/seminar/100236",
+          "https://www.onecareer.jp/events/seminar/101969",
+          "https://www.onecareer.jp/events/seminar/101328"
         ],
         "nextUrl": "",
-        "note": "일반 크롬에서 검색어 엔지니어·28졸 요청 주소의 첫 모집 결과를 확인했습니다. 화면은 자기 졸업연도 대상 필터가 켜진 상태이며 규모 제한은 없습니다. 2페이지 버튼을 눌렀으나 확인 시 주소·공고 결과가1페이지와 같아 새 페이지로 세지 않았습니다. 다음 실행에서 동일 화면의2페이지 결과 로딩과28졸 조건을 확인합니다. 광고·다른 업계도 섞여 있어 미심사 상세 후보는 대기에 보존했습니다. 저장된 기존 정밀 검색의3페이지 대기 위치는 별도로 보존했습니다.\n2026-11-27: 일반 크롬의28졸 표시·규모 제한 없는 첫 모집 결과와 공개 후보를 재확인했습니다. 검색어 요청은 엔지니어이나 실제 화면에는 비IT·광고가 섞여 필터 적용을 단정하지 않습니다. 공개2페이지 버튼을 눌렀지만 URL은page=1이고 공고ID집합도 같아 추가 열람 페이지로 세지 않았습니다. 첫 페이지 미심사 후보는 보존하고 다음은2페이지 결과 변경 확인입니다. 대기103886 상세는 제목 외 대상·본문이 추출되지 않아 대기를 유지합니다.\n2026-11-29: 일반 크롬에서28졸 표시·규모 제한 없는 설명회 첫 모집 결과와 새 후보를 확인했습니다. 비IT·광고가 섞여 URL의 엔지니어 필터가 전부 적용됐다고 가정하지 않습니다. 화면의2페이지 버튼을 눌렀지만 전후 공고ID 집합이 동일하여 새 열람 페이지로 기록하지 않았습니다. 다음은 공개2페이지 결과 변경 확인 및 대기 상세 검토입니다. 저장된103886 JFE엔지니어링 상세는 주최기업·제목·항목 머리말만 보이고 대상·마감·본문이 표시되지 않아 대기를 유지합니다."
+        "note": "일반 크롬에서 검색어 엔지니어·28졸 요청 주소의 첫 모집 결과를 확인했습니다. 화면은 자기 졸업연도 대상 필터가 켜진 상태이며 규모 제한은 없습니다. 2페이지 버튼을 눌렀으나 확인 시 주소·공고 결과가1페이지와 같아 새 페이지로 세지 않았습니다. 다음 실행에서 동일 화면의2페이지 결과 로딩과28졸 조건을 확인합니다. 광고·다른 업계도 섞여 있어 미심사 상세 후보는 대기에 보존했습니다. 저장된 기존 정밀 검색의3페이지 대기 위치는 별도로 보존했습니다.\n2026-11-27: 일반 크롬의28졸 표시·규모 제한 없는 첫 모집 결과와 공개 후보를 재확인했습니다. 검색어 요청은 엔지니어이나 실제 화면에는 비IT·광고가 섞여 필터 적용을 단정하지 않습니다. 공개2페이지 버튼을 눌렀지만 URL은page=1이고 공고ID집합도 같아 추가 열람 페이지로 세지 않았습니다. 첫 페이지 미심사 후보는 보존하고 다음은2페이지 결과 변경 확인입니다. 대기103886 상세는 제목 외 대상·본문이 추출되지 않아 대기를 유지합니다.\n2026-11-29: 일반 크롬에서28졸 표시·규모 제한 없는 설명회 첫 모집 결과와 새 후보를 확인했습니다. 비IT·광고가 섞여 URL의 엔지니어 필터가 전부 적용됐다고 가정하지 않습니다. 화면의2페이지 버튼을 눌렀지만 전후 공고ID 집합이 동일하여 새 열람 페이지로 기록하지 않았습니다. 다음은 공개2페이지 결과 변경 확인 및 대기 상세 검토입니다. 저장된103886 JFE엔지니어링 상세는 주최기업·제목·항목 머리말만 보이고 대상·마감·본문이 표시되지 않아 대기를 유지합니다.\n2026-11-30: 규모 제한 없는28졸 표시 첫 설명회 결과와 후보를 확인했습니다. 초기 로딩 중 결과 없음은 페이지로 세지 않았습니다. 로딩 완료 후 공개2페이지 버튼을 다시 눌렀으나 URL은page=1이고 전후 공고ID 집합이 동일해 새 페이지를 기록하지 않았습니다. 다음은 공개2페이지의 실제 결과 변경 확인과 상세 대기 심사입니다. 대기99736 아일의28졸 설명회와12/22·23 온라인 회차·신청 마감 표시를 확인했으나 법인 단독 매출·직무 상세 확인이 남아 보류합니다. 공식 회사 자료에2026년7월기 연결208.89억엔이 표시되지만 이를 단독 실적으로 대체하지 않습니다."
       }
     ],
     "gaishi": [
@@ -10879,7 +10983,7 @@ window.dailyScan = {
         "label": "28졸 IT 엔지니어·시스템 엔지니어",
         "startUrl": "https://gaishishukatsu.com/recruiting_info?order=recommend&groupedJobTypeIDs=5&groupedJobTypeIDs=4&gy=2028&allgy=false&page=1&eventStart=&eventEnd=&entryStart=&entryEnd=",
         "status": "partial",
-        "checkedOn": "2026-11-29",
+        "checkedOn": "2026-11-30",
         "pages": [
           {
             "url": "https://gaishishukatsu.com/recruiting_info?allgy=true&groupedJobTypeIDs=5&order=recommend",
@@ -10980,7 +11084,7 @@ window.dailyScan = {
           "https://gaishishukatsu.com/recruiting_info/view/15387"
         ],
         "nextUrl": "",
-        "note": "11월 19일 저장된 28졸·IT/시스템 엔지니어 검색을 공개 브라우저에서 다시 열었으나 결과 없음 화면이 표시되고 로딩 오류가 발생했습니다. 모집 결과 페이지 수는 늘리지 않았습니다. 공개 조건 메뉴에서 필터 상태를 재설정한 뒤 첫 페이지부터 재시도합니다. 15288은 금융 DX 설명회 내용·마감은 확인했으나 채용 법인 공식 사원 수가 확인되지 않아 pending에 보존합니다. 도메인 보완 검색으로 Supership 두 공고를 재확인했습니다.\n2026-11-20 예약 갱신: 저장된 28졸 두 직종 검색 URL은 도구 접근 오류, 추천 목록도 모집 행 본문 없이 표시. 새 열람 페이지 수 없음. 도메인 보완 검색으로 대기15041 기프티를 상세 확인하고 법인308명 근거로 추가. 15288 상세 접근 오류 유지. PKSHA15418의 모집 중 2~4차 마감·대상·직무·도쿄 근무를 재확인, 지난 1차 기록은 보존.\n2026-11-23: 일반 공개 브라우저에서 저장된 2028졸·IT/시스템 엔지니어 검색의 모집 결과가 정상 표시되었습니다. 화면의 2·3 버튼을 차례로 눌러 마지막 3페이지까지 서로 다른 결과를 확인하고 미심사 후보를 pending에 보존했습니다. 기존 페이지 기록은 중복 가산하지 않았습니다. 목록 순회는 마지막까지 도달했으나 대기 후보 심사가 남아 partial입니다. 15288은 검색 도구 접근 오류 지속, 15438 유니크비전은 12/2 정오 마감·12/4 온라인 설명회·AWS 직무를 확인했으나 법인 인원·확정 매출 조건 확인이 남아 보류합니다.\n2026-11-24: 28졸·IT/시스템 엔지니어 공개 목록 1페이지부터 화면의 2·3 버튼을 차례로 눌러 마지막 3페이지까지 재확인했습니다. 기존 이력은 중복 가산하지 않고 미심사 후보만 추가 보존했습니다. 상세 심사가 남아 전체 완료가 아닙니다.\n2026-11-25: 일반 크롬에서2028졸·IT엔지니어·시스템엔지니어 필터와 첫 페이지 모집 결과를 재확인했습니다.2페이지 버튼의 접근 가능한 대상을 찾지 못해 이번에는1페이지만 확인했고 새 페이지 수는 가산하지 않았습니다. 새 상세 후보를 대기에 보존했습니다. 다음은 공개 화면의2페이지 버튼이며 전날 확인한2~3페이지 후보도 심사가 남아 있습니다.\n2026-11-27: 일반 크롬에서 저장된28졸·IT/시스템 엔지니어 검색의 첫 모집 결과를 확인하고 새 미심사 후보를 보존했습니다. 화면 DOM에는2·3 버튼이 있으나 접근 가능한2 버튼의 클릭 대상을 찾지 못해 다음 결과를 확인하지 못했습니다. 새 열람 페이지를 가산하지 않았고 다음은 공개2페이지 버튼 재시도입니다.15438 상세의28졸 대상과CTO설명회는 확인했으나 채용 법인 인원·매출 근거가 남아 보류를 유지합니다.\n2026-11-29: 저장된28졸·IT/시스템 엔지니어 공개 검색의 첫 모집 결과를 재확인했습니다. 화면의2페이지 버튼을 눌렀지만 aria-current는1이고 URL·공고ID 집합도 바뀌지 않아 새 페이지로 세지 않았습니다. 다음은 공개2페이지 결과 변경 재시도와 대기 후보 심사입니다. 대기15288 퓨처 금융DX설명회 원문에 개최 종료·참가 불가가 명시되어 대기 검토를 마쳤으며 신규 등록하지 않았습니다."
+        "note": "11월 19일 저장된 28졸·IT/시스템 엔지니어 검색을 공개 브라우저에서 다시 열었으나 결과 없음 화면이 표시되고 로딩 오류가 발생했습니다. 모집 결과 페이지 수는 늘리지 않았습니다. 공개 조건 메뉴에서 필터 상태를 재설정한 뒤 첫 페이지부터 재시도합니다. 15288은 금융 DX 설명회 내용·마감은 확인했으나 채용 법인 공식 사원 수가 확인되지 않아 pending에 보존합니다. 도메인 보완 검색으로 Supership 두 공고를 재확인했습니다.\n2026-11-20 예약 갱신: 저장된 28졸 두 직종 검색 URL은 도구 접근 오류, 추천 목록도 모집 행 본문 없이 표시. 새 열람 페이지 수 없음. 도메인 보완 검색으로 대기15041 기프티를 상세 확인하고 법인308명 근거로 추가. 15288 상세 접근 오류 유지. PKSHA15418의 모집 중 2~4차 마감·대상·직무·도쿄 근무를 재확인, 지난 1차 기록은 보존.\n2026-11-23: 일반 공개 브라우저에서 저장된 2028졸·IT/시스템 엔지니어 검색의 모집 결과가 정상 표시되었습니다. 화면의 2·3 버튼을 차례로 눌러 마지막 3페이지까지 서로 다른 결과를 확인하고 미심사 후보를 pending에 보존했습니다. 기존 페이지 기록은 중복 가산하지 않았습니다. 목록 순회는 마지막까지 도달했으나 대기 후보 심사가 남아 partial입니다. 15288은 검색 도구 접근 오류 지속, 15438 유니크비전은 12/2 정오 마감·12/4 온라인 설명회·AWS 직무를 확인했으나 법인 인원·확정 매출 조건 확인이 남아 보류합니다.\n2026-11-24: 28졸·IT/시스템 엔지니어 공개 목록 1페이지부터 화면의 2·3 버튼을 차례로 눌러 마지막 3페이지까지 재확인했습니다. 기존 이력은 중복 가산하지 않고 미심사 후보만 추가 보존했습니다. 상세 심사가 남아 전체 완료가 아닙니다.\n2026-11-25: 일반 크롬에서2028졸·IT엔지니어·시스템엔지니어 필터와 첫 페이지 모집 결과를 재확인했습니다.2페이지 버튼의 접근 가능한 대상을 찾지 못해 이번에는1페이지만 확인했고 새 페이지 수는 가산하지 않았습니다. 새 상세 후보를 대기에 보존했습니다. 다음은 공개 화면의2페이지 버튼이며 전날 확인한2~3페이지 후보도 심사가 남아 있습니다.\n2026-11-27: 일반 크롬에서 저장된28졸·IT/시스템 엔지니어 검색의 첫 모집 결과를 확인하고 새 미심사 후보를 보존했습니다. 화면 DOM에는2·3 버튼이 있으나 접근 가능한2 버튼의 클릭 대상을 찾지 못해 다음 결과를 확인하지 못했습니다. 새 열람 페이지를 가산하지 않았고 다음은 공개2페이지 버튼 재시도입니다.15438 상세의28졸 대상과CTO설명회는 확인했으나 채용 법인 인원·매출 근거가 남아 보류를 유지합니다.\n2026-11-29: 저장된28졸·IT/시스템 엔지니어 공개 검색의 첫 모집 결과를 재확인했습니다. 화면의2페이지 버튼을 눌렀지만 aria-current는1이고 URL·공고ID 집합도 바뀌지 않아 새 페이지로 세지 않았습니다. 다음은 공개2페이지 결과 변경 재시도와 대기 후보 심사입니다. 대기15288 퓨처 금융DX설명회 원문에 개최 종료·참가 불가가 명시되어 대기 검토를 마쳤으며 신규 등록하지 않았습니다.\n2026-11-30: 28졸·IT/시스템 엔지니어 공개 목록의 첫 모집 결과와 새 후보를 확인했습니다. 화면의2페이지 버튼을 눌렀지만 선택 페이지1과 공고 결과가 유지되어 새 페이지 수는 가산하지 않았습니다. 다음은 공개2페이지 버튼 결과 변경 재시도입니다. 대기14958 레버리지즈의28졸 풀스택 엔지니어 본선고 대상(2027년4월~2028년3월 졸업 예정)을 확인했으나 채용 법인 단독 매출·클라우드 사업 등 새 조건 확인은 남아 대기를 유지합니다."
       },
       {
         "id": "engineer-featured",
@@ -11016,7 +11120,7 @@ window.dailyScan = {
         "label": "기업 공식 28졸 엔지니어 신입·선고 확인",
         "startUrl": "https://cybozu.co.jp/recruit/entry/newgrad/cloudplatform-engineer2028.html",
         "status": "partial",
-        "checkedOn": "2026-11-29",
+        "checkedOn": "2026-11-30",
         "pages": [
           {
             "url": "https://cybozu.co.jp/recruit/entry/newgrad/cloudplatform-engineer2028.html",
@@ -11142,7 +11246,7 @@ window.dailyScan = {
           "https://internet.gmo/recruit_news/article/69/"
         ],
         "nextUrl": "",
-        "note": "기업별 공개 신입·선고 페이지를 보완 확인했습니다. 등록된 공고의 대상·직무·사원 수를 확인했고, 예약 일정이 마이페이지에서만 공개되는 경우 공고 요약에 표시했습니다. pending은 28졸 선고 접수 상태·채용 법인 또는 단독 사원 수 확인이 남은 공식 안내입니다. 전체 사이트 순회 완료를 뜻하지 않습니다. 소니네트워크커뮤니케이션즈는 공식 프로필 접근 제한, 히타치사회정보서비스는 그룹 합산 인원만 확인되어 보류했습니다. 2026-11-19 사용자 요청으로 근거가 있는 근사 인원·채용 사이트 인원 사용을 허용했습니다. 소니네트워크커뮤니케이션즈 약 800명과 히타치사회정보서비스 약 2,820명으로 보류를 해제하고 28졸 SE 모집을 등록했습니다.\n2026-11-20 예약 갱신: 클래스메소드·서버웍스·사이보우즈 클라우드 기반 28졸 공식 모집을 재확인. 실제 확인한 세 항목만 확인일 변경. 사이보우즈는 연중 접수, AWS·클라우드 등 기술 내용은 원문과 일치. GMO인터넷28졸 엔지니어 본선고 안내를 발견했으나 별도 상세·법인 인원 확인은 남아 pending에 추가.\n2026-11-23 클래스메소드28졸 AWS 개발·인프라 모집, 서버웍스28년4월입사 AWS 신입 설명회(11~12월 온라인), 사이보우즈28졸 클라우드 기반 SRE 모집의 대상·직무·접수 경로를 재확인했습니다. 공개 신청 마감일이 없어 날짜는 비워 두고 실제 재확인한 세 항목만 verifiedOn을 갱신했습니다.\n2026-11-24: 클래스메소드28졸 AWS 개발·인프라, 서버웍스28년4월입사 AWS 설명회, 사이보우즈28졸 클라우드 기반 SRE, JBS28졸 선고 연계 설명회 및 CEC28졸 SE 모집의 대상·내용·접수 경로를 원문에서 재확인했습니다. 신청 마감일 미공개는 날짜를 비워 유지했습니다. 확인한 5개 항목만 verifiedOn을 갱신했습니다. JBS 인원은 공식 유가증권보고서의 법인 단독2,759명으로 정정했습니다.\n2026-11-25: 클래스메소드28졸 AWS·AI 개발/클라우드 인프라 모집, 서버웍스2028년4월입사 모집과11/27·12/2·12/8·12/18·12/25 온라인 설명회, 사이보우즈28졸 클라우드기반 모집의 대상·내용·접수 링크를 원문에서 재확인했습니다. 마감일 미공개는 빈 값 유지. 실제 확인한3건만 verifiedOn 갱신. DTS90831은12/16 온라인 회차가 만석이고 사전등록만 가능해 신규 활성 공고로 추가하지 않았습니다. 사이트별 도메인 보완 검색으로 온라인·간토 외 지역·클라우드/다른 업계 후보를 살폈지만 전수 확인은 아닙니다.\n2026-11-27: 클래스메소드28졸 AWS·AI 개발/인프라, 서버웍스2028년4월입사 AWS 모집, 사이보우즈28졸 클라우드기반 SRE, JBS28졸 선고 연계 설명회, CEC28졸 SE 모집의 대상·내용·공개 접수 경로를 재확인했습니다. 확인한5건만 verifiedOn 변경, 마감 미공개는 빈 값 유지. IIJ 공식 모집요강은 졸업연도와28졸 현재 본선고 접수를 특정할 수 없어 대기. DTS 공식 직접 조회는403이지만 공개 검색에28졸 모집요강·에ント리 안내가 제공되었습니다. 현재28졸 본선고 일정인지 사전등록인지 분명하지 않아 새 본선고를 등록하지 않았습니다. 네 출처 도메인 보완 검색에서 온라인·간토 외 지역·인턴/설명회/선고 후보를 살폈고 미심사 후보는 대기에 보존했습니다.\n2026-11-29: 클래스메소드28졸 AWS·AI 개발/인프라, 서버웍스2028년4월입사 AWS 모집, 사이보우즈28졸 클라우드기반 SRE, JBS28졸 선고 연계 설명회, CEC28졸 SE 모집의 대상·내용·접수 경로를 원문에서 재확인하고 해당5건만 확인일을 갱신했습니다. DTS공식 모집요강은 일반 크롬에서2028년3월 졸업 대상·SE직무·설명회 후 선고 절차와 현재 엔트리 접수를 확인했습니다. 공식 회사정보의 단독3,199명·2026년3월기 단독882.35억엔 및 AWS/Azure 사업을 함께 확인하여 일반 SE모집1건을 등록했습니다. 세부 클라우드 배치와 공개 마감은 없어 추정하지 않았습니다. 네 출처별 도메인 보완 검색으로 다른 업계·온라인·간토 외 지역·인턴/설명회/선고 후보를 살폈으며 전수 확인은 아닙니다."
+        "note": "기업별 공개 신입·선고 페이지를 보완 확인했습니다. 등록된 공고의 대상·직무·사원 수를 확인했고, 예약 일정이 마이페이지에서만 공개되는 경우 공고 요약에 표시했습니다. pending은 28졸 선고 접수 상태·채용 법인 또는 단독 사원 수 확인이 남은 공식 안내입니다. 전체 사이트 순회 완료를 뜻하지 않습니다. 소니네트워크커뮤니케이션즈는 공식 프로필 접근 제한, 히타치사회정보서비스는 그룹 합산 인원만 확인되어 보류했습니다. 2026-11-19 사용자 요청으로 근거가 있는 근사 인원·채용 사이트 인원 사용을 허용했습니다. 소니네트워크커뮤니케이션즈 약 800명과 히타치사회정보서비스 약 2,820명으로 보류를 해제하고 28졸 SE 모집을 등록했습니다.\n2026-11-20 예약 갱신: 클래스메소드·서버웍스·사이보우즈 클라우드 기반 28졸 공식 모집을 재확인. 실제 확인한 세 항목만 확인일 변경. 사이보우즈는 연중 접수, AWS·클라우드 등 기술 내용은 원문과 일치. GMO인터넷28졸 엔지니어 본선고 안내를 발견했으나 별도 상세·법인 인원 확인은 남아 pending에 추가.\n2026-11-23 클래스메소드28졸 AWS 개발·인프라 모집, 서버웍스28년4월입사 AWS 신입 설명회(11~12월 온라인), 사이보우즈28졸 클라우드 기반 SRE 모집의 대상·직무·접수 경로를 재확인했습니다. 공개 신청 마감일이 없어 날짜는 비워 두고 실제 재확인한 세 항목만 verifiedOn을 갱신했습니다.\n2026-11-24: 클래스메소드28졸 AWS 개발·인프라, 서버웍스28년4월입사 AWS 설명회, 사이보우즈28졸 클라우드 기반 SRE, JBS28졸 선고 연계 설명회 및 CEC28졸 SE 모집의 대상·내용·접수 경로를 원문에서 재확인했습니다. 신청 마감일 미공개는 날짜를 비워 유지했습니다. 확인한 5개 항목만 verifiedOn을 갱신했습니다. JBS 인원은 공식 유가증권보고서의 법인 단독2,759명으로 정정했습니다.\n2026-11-25: 클래스메소드28졸 AWS·AI 개발/클라우드 인프라 모집, 서버웍스2028년4월입사 모집과11/27·12/2·12/8·12/18·12/25 온라인 설명회, 사이보우즈28졸 클라우드기반 모집의 대상·내용·접수 링크를 원문에서 재확인했습니다. 마감일 미공개는 빈 값 유지. 실제 확인한3건만 verifiedOn 갱신. DTS90831은12/16 온라인 회차가 만석이고 사전등록만 가능해 신규 활성 공고로 추가하지 않았습니다. 사이트별 도메인 보완 검색으로 온라인·간토 외 지역·클라우드/다른 업계 후보를 살폈지만 전수 확인은 아닙니다.\n2026-11-27: 클래스메소드28졸 AWS·AI 개발/인프라, 서버웍스2028년4월입사 AWS 모집, 사이보우즈28졸 클라우드기반 SRE, JBS28졸 선고 연계 설명회, CEC28졸 SE 모집의 대상·내용·공개 접수 경로를 재확인했습니다. 확인한5건만 verifiedOn 변경, 마감 미공개는 빈 값 유지. IIJ 공식 모집요강은 졸업연도와28졸 현재 본선고 접수를 특정할 수 없어 대기. DTS 공식 직접 조회는403이지만 공개 검색에28졸 모집요강·에ント리 안내가 제공되었습니다. 현재28졸 본선고 일정인지 사전등록인지 분명하지 않아 새 본선고를 등록하지 않았습니다. 네 출처 도메인 보완 검색에서 온라인·간토 외 지역·인턴/설명회/선고 후보를 살폈고 미심사 후보는 대기에 보존했습니다.\n2026-11-29: 클래스메소드28졸 AWS·AI 개발/인프라, 서버웍스2028년4월입사 AWS 모집, 사이보우즈28졸 클라우드기반 SRE, JBS28졸 선고 연계 설명회, CEC28졸 SE 모집의 대상·내용·접수 경로를 원문에서 재확인하고 해당5건만 확인일을 갱신했습니다. DTS공식 모집요강은 일반 크롬에서2028년3월 졸업 대상·SE직무·설명회 후 선고 절차와 현재 엔트리 접수를 확인했습니다. 공식 회사정보의 단독3,199명·2026년3월기 단독882.35억엔 및 AWS/Azure 사업을 함께 확인하여 일반 SE모집1건을 등록했습니다. 세부 클라우드 배치와 공개 마감은 없어 추정하지 않았습니다. 네 출처별 도메인 보완 검색으로 다른 업계·온라인·간토 외 지역·인턴/설명회/선고 후보를 살폈으며 전수 확인은 아닙니다.\n2026-11-30: 클래스메소드28졸 AWS·AI 개발/인프라, 서버웍스2028년4월입사 AWS 모집, 사이보우즈28졸 클라우드 기반 SRE, JBS28졸 선고 연계 설명회, CEC28졸 SE 모집의 대상·내용·공개 접수 경로를 원문에서 재확인하고 해당5건만 verifiedOn을 갱신했습니다. DTS 공식 원문은 검색 도구403으로 오늘 확인일을 변경하지 않았습니다. IIJ 공개 모집요강의2028졸 회원등록 경로·일반 선고 절차는 확인했으나 현재28졸 본선고 접수 시작과 세부 일정을 확정하지 못해 대기를 유지합니다. BIPROGY는28졸 마이페이지·연중 이벤트 안내가 있지만28졸 인턴십 개최 종료가 표시되며 구체적인28졸 본선고 접수 공고는 아직 특정하지 못해 보류합니다. 네 출처 도메인 보완 검색에서 다른 업계·온라인·간토 외 지역과 인턴/설명회/선고 후보를 살폈으며 전수 확인은 아닙니다."
       },
       {
         "id": "employee100-supplement-20261120",
@@ -11163,14 +11267,14 @@ window.dailyScan = {
         "label": "매출 500억~5,000억 엔·클라우드 기업 확인",
         "startUrl": "https://www.iij.ad.jp/company/about/outline/",
         "status": "partial",
-        "checkedOn": "2026-11-29",
+        "checkedOn": "2026-11-30",
         "pages": [],
         "pending": [
           "https://www.iij.ad.jp/recruit/newgrad/guidelines.html",
           "https://www.biprogy.com/recruit/recruiting/"
         ],
         "nextUrl": "",
-        "note": "회사별 단독 매출·클라우드 사업과 채용 경로를 보완 확인. IIJ·DTS·BIPROGY·JBS·CEC 5개 기업이 매출·클라우드 조건에 해당. JBS와 CEC의 기존 28졸 공고만 접수 경로까지 재확인했으며 미확인 공고는 추가하지 않음. 크레스코 단독323.33억 엔은 제외. 네트원은 28졸 SCSK 통합 채용으로 채용 법인 확인이 필요하고, TISI는 합병 전 TIS 매출을 현 법인 실적으로 간주할 수 없어 보류. 기업별 보완 확인이며 모집 목록 열람 페이지 수는 증가시키지 않음.\n2026-11-21 IIJ 마이나비2028 온라인 설명회 2건의 개별 모집 내용을 추가 확인해 등록했습니다. 공식 본선고 확인 대기는 유지합니다. 매출은 사용자 확인에 따라 법인 단독 우선·미공개 시에만 연결 대체 표기를 유지합니다.\n2026-11-29: DTS공식 회사정보에서2026년3월기 단독 매출88,235백만엔·단독3,199명을 재확인하고 AWS/Azure 사업과 공식28졸 SE현재 엔트리·선고 안내를 확인하여 대기를 해제했습니다. IIJ·BIPROGY 공식 본선고 대기는 유지합니다."
+        "note": "회사별 단독 매출·클라우드 사업과 채용 경로를 보완 확인. IIJ·DTS·BIPROGY·JBS·CEC 5개 기업이 매출·클라우드 조건에 해당. JBS와 CEC의 기존 28졸 공고만 접수 경로까지 재확인했으며 미확인 공고는 추가하지 않음. 크레스코 단독323.33억 엔은 제외. 네트원은 28졸 SCSK 통합 채용으로 채용 법인 확인이 필요하고, TISI는 합병 전 TIS 매출을 현 법인 실적으로 간주할 수 없어 보류. 기업별 보완 확인이며 모집 목록 열람 페이지 수는 증가시키지 않음.\n2026-11-21 IIJ 마이나비2028 온라인 설명회 2건의 개별 모집 내용을 추가 확인해 등록했습니다. 공식 본선고 확인 대기는 유지합니다. 매출은 사용자 확인에 따라 법인 단독 우선·미공개 시에만 연결 대체 표기를 유지합니다.\n2026-11-29: DTS공식 회사정보에서2026년3월기 단독 매출88,235백만엔·단독3,199명을 재확인하고 AWS/Azure 사업과 공식28졸 SE현재 엔트리·선고 안내를 확인하여 대기를 해제했습니다. IIJ·BIPROGY 공식 본선고 대기는 유지합니다.\n2026-11-30: IIJ 공식 모집요강의2028졸 회원등록 경로와 일반 직무·선고 절차를 재확인했으나28졸 본선고 접수 시작 여부는 미확정입니다. BIPROGY는28졸 마이페이지·연중 이벤트만 공개되고28졸 인턴십 개최 종료를 명시합니다. 두 기업의 구체적인 신규 모집 확인 대기를 유지합니다."
       }
     ]
   },
@@ -11187,7 +11291,7 @@ window.dailyScan = {
     {
       "company": "IIJ",
       "recruitUrl": "https://www.iij.ad.jp/recruit/newgrad/guidelines.html",
-      "recruitStatus": "마이나비2028에서 현재 안내되는 온라인 기업·직무 소개 및 IT 업계 이해 설명회 2건을 확인해 등록. 전체 신청 마감은 2027-02-28이며 회차 예약은 마이페이지 확인. 공식 본선고의 28졸 접수 상태는 별도 확인 대기. 2026-11-27 공식 모집요강·선고 흐름을 재확인했지만 대상 졸업연도가 공개 본문에 없어28졸 본선고로 확정하지 않았습니다."
+      "recruitStatus": "마이나비2028에서 현재 안내되는 온라인 기업·직무 소개 및 IT 업계 이해 설명회 2건을 확인해 등록. 전체 신청 마감은 2027-02-28이며 회차 예약은 마이페이지 확인. 공식 본선고의 28졸 접수 상태는 별도 확인 대기. 2026-11-27 공식 모집요강·선고 흐름을 재확인했지만 대상 졸업연도가 공개 본문에 없어28졸 본선고로 확정하지 않았습니다. 2026-11-30 공식 모집요강에2028졸 회원등록 링크·온라인 설명회 필수·서류/적성/면접 절차는 있지만28졸 본선고 현재 접수 시작 여부는 확정하지 못해 대기를 유지합니다."
     },
     {
       "company": "DTS",
@@ -11197,7 +11301,7 @@ window.dailyScan = {
     {
       "company": "BIPROGY",
       "recruitUrl": "https://www.biprogy.com/recruit/recruiting/",
-      "recruitStatus": "28졸 마이페이지 및 인턴십 안내 공개. 공개된 본선고 상세의 27졸 조건을 28졸에 적용하지 않았으며 구체 모집은 확인 대기."
+      "recruitStatus": "28졸 마이페이지 및 인턴십 안내 공개. 공개된 본선고 상세의 27졸 조건을 28졸에 적용하지 않았으며 구체 모집은 확인 대기. 2026-11-30 공식28졸 안내는 인턴십 개최 종료와 연중 이벤트의 마이페이지 안내를 표시합니다. 구체적인28졸 본선고 접수는 아직 특정하지 못해 대기를 유지합니다."
     },
     {
       "company": "일본비즈니스시스템즈(JBS)",
@@ -11211,12 +11315,12 @@ window.dailyScan = {
     }
   ],
   "foreignHiringResearch": {
-    "checkedOn": "2026-11-29",
+    "checkedOn": "2026-11-30",
     "companyCount": 87,
     "counts": {
       "confirmed": 30,
-      "unknown": 41,
-      "policy_only": 10,
+      "unknown": 40,
+      "policy_only": 11,
       "group_only": 4,
       "none_reported": 1,
       "not_recruiting": 1
